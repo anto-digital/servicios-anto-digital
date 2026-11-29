@@ -969,14 +969,14 @@ details.faq-item p { font-size: .86rem; color: var(--fg2); line-height: 1.75; ma
   const faqs = [
     {k:['precio','cuesta','vale','cobras','costo','cuanto'],r:'Los precios con descuento de lanzamiento son: Página de ventas $200.000 · Redes + Meta $150.000 · Pack completo $300.000 · Capacitación 1 a 1 $70.000/sesión · Mantenimiento $100.000/mes. Todos tienen 75% OFF sobre el precio de agencia. ¿Querés más detalles?'},
     {k:['tiempo','tarda','demora','dias','semanas','plazo'],r:'Una página de ventas lleva entre 7 y 14 días desde que tenemos toda la información. La configuración de publicidad en Meta tarda entre 2 y 5 días adicionales.'},
-    {k:['pago','cuotas','mitad','adelanto','seña','transferencia'],r:'Trabajamos con 50% al inicio y 50% a la entrega. También podemos coordinar otras modalidades según el proyecto. Consultame sin compromiso.'},
+    {k:['forma de pago','cuotas','mitad','adelanto','seña','transferencia','como pago','como se paga'],r:'Trabajamos con 50% al inicio y 50% a la entrega. También podemos coordinar otras modalidades según el proyecto. Consultame sin compromiso.'},
     {k:['mercadopago','cobrar','pagos','automatico','pasarela','dinero','cuenta'],r:'Integro MercadoPago a tu página para que tus clientes te paguen directo a tu cuenta. El dinero queda en tu cuenta de MercadoPago y lo transferís a tu CBU cuando querés. MercadoPago cobra una comisión por transacción, que te explico en detalle durante la consulta.'},
     {k:['publicidad','meta','facebook','instagram','ads','campana','anuncio'],r:'Configuro tu Fan Page en Facebook e Instagram y dejo lista tu primera campaña de publicidad en Meta. El presupuesto diario lo manejás vos y va directo a Meta — podés arrancar con muy poco.'},
     {k:['dominio','web','url','link','direccion','nombre'],r:'El dominio propio es opcional. Tu página ya funciona en internet de forma gratuita sin necesidad de comprarlo. Si después lo querés, te guío paso a paso sin costo adicional.'},
     {k:['google','seo','buscar','aparece','posicion'],r:'La página queda indexada y Google puede encontrarla. Para aparecer en los primeros resultados se trabaja el SEO, que lleva tiempo. Para resultados rápidos, la publicidad en Meta es más efectiva al inicio.'},
     {k:['celular','movil','telefono','responsive','pantalla'],r:'Sí, todas las páginas están adaptadas para verse perfectas en celular y computadora. El 70% de las visitas vienen desde el teléfono, así que es prioridad.'},
     {k:['garantia','revision','cambios','devolucion'],r:'Incluyo revisiones dentro del alcance acordado hasta que el resultado sea exactamente lo que necesitás. Una vez que das el OK final, el proyecto está entregado y es tuyo.'},
-    {k:['aprender','enseñar','mentoria','curso','programa','semanas'],r:'Sí, también tengo un programa de 4 semanas donde te enseño a hacer todo vos: página de ventas, pasarelas de pago, redes y publicidad, y resultados. Consultame el precio por WhatsApp.'},
+    {k:['aprender','enseñan','enseñas','enseñar','mentoria','mentoría','curso','programa','semanas','que enseñ','lo que enseñ','aprendo','aprender'],r:'Sí, tengo un programa de 4 semanas donde te enseño a crear tu presencia digital completa: página de ventas, pasarela de cobro, redes sociales y publicidad en Meta. Todo paso a paso, sin tecnicismos. Consultame el precio por WhatsApp.'},
     {k:['regalo','resena','opinion','reseña'],r:'Si ya trabajamos juntos y dejás tu reseña, te regalo una guía de sanación emocional de mi tienda. Escribime por WhatsApp para coordinar.'},
     {k:['tecnologia','programar','programacion','saber','dificil','complicado'],r:'No necesitás saber nada de tecnología ni programación. Está pensado para personas que saben de su negocio, no de técnica. Te acompaño en cada paso y te explico todo en palabras simples.'},
     {k:['fisico','producto','vender','tienda','catalogo'],r:'Sí, funciona para productos físicos siempre que tengas una oferta clara y no manejes stock muy variable. Funciona muy bien para productores, artesanos, reposteros y negocios con catálogo fijo.'},
@@ -1028,6 +1028,11 @@ details.faq-item p { font-size: .86rem; color: var(--fg2); line-height: 1.75; ma
     });
   }
 
+  function matchKw(text, kw){
+    const escaped = kw.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    return new RegExp('(^|[\\s,.:!?¿¡])'+escaped,'i').test(text) || text === kw;
+  }
+
   function handleOption(o){
     addMsg(o.label, 'user');
     opts.innerHTML = '';
@@ -1038,7 +1043,7 @@ details.faq-item p { font-size: .86rem; color: var(--fg2); line-height: 1.75; ma
     }
     let resp = null;
     for(const faq of faqs){
-      if(faq.k.some(k => t.includes(k))){ resp = faq.r; break; }
+      if(faq.k.some(k => matchKw(t, k))){ resp = faq.r; break; }
     }
     setTimeout(()=>{
       if(resp){
@@ -1062,7 +1067,7 @@ details.faq-item p { font-size: .86rem; color: var(--fg2); line-height: 1.75; ma
     }
     let resp = null;
     for(const faq of faqs){
-      if(faq.k.some(k => t.includes(k))){ resp = faq.r; break; }
+      if(faq.k.some(k => matchKw(t, k))){ resp = faq.r; break; }
     }
     setTimeout(()=>{
       if(resp){
