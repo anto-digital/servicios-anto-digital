@@ -123,8 +123,9 @@ body::before {
 .hero-text { display: grid; gap: 2.25rem; }
 .hero-visual { display: none; }
 @media (min-width: 820px) {
-  .hero { padding-top: 0; padding-bottom: 0; min-height: 300vh; }
-  .hero-inner { grid-template-columns: 1fr 1fr; gap: 3rem; position: sticky; top: 0; height: 100vh; }
+  .story-track { height: 300vh; }
+  .hero { position: sticky; top: 0; height: 100vh; padding: 0; display: flex; align-items: center; overflow: hidden; }
+  .hero-inner { grid-template-columns: 1fr 1fr; gap: 3rem; padding: 0 2rem; }
   .hero-visual { display: flex; align-items: center; justify-content: center; }
   .hero-visual svg { width: 100%; max-width: 480px; height: auto; }
 }
@@ -449,6 +450,7 @@ details.faq-item p { font-size: .86rem; color: var(--fg2); line-height: 1.75; ma
 </style>
 
 <!-- HERO -->
+<div class="story-track">
 <header class="hero">
   <div class="hero-orb orb1"></div>
   <div class="hero-orb orb2"></div>
@@ -482,16 +484,6 @@ details.faq-item p { font-size: .86rem; color: var(--fg2); line-height: 1.75; ma
         <div class="quad q2"></div>
         <div class="quad q3"></div>
         <div class="quad q4"></div>
-      </div>
-        <div class="scroll-stage">
-          <svg viewBox="0 0 480 320" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%"><rect x="20" y="10" width="440" height="265" rx="10" fill="#1a1510" stroke="#D4A843" stroke-width="1.5"/><rect x="30" y="20" width="420" height="245" rx="5" fill="#0a0908"/><rect x="30" y="20" width="420" height="38" fill="#120e0a"/><line x1="30" y1="58" x2="450" y2="58" stroke="#D4A843" stroke-width="0.5" stroke-opacity="0.3"/><rect x="48" y="30" width="52" height="8" rx="2" fill="#D4A843" opacity="0.9"/><rect x="48" y="40" width="30" height="4" rx="1" fill="#9A8B70" opacity="0.5"/><rect x="295" y="34" width="38" height="6" rx="2" fill="#9A8B70" opacity="0.5"/><rect x="343" y="34" width="38" height="6" rx="2" fill="#9A8B70" opacity="0.5"/><rect x="393" y="30" width="45" height="14" rx="7" fill="#D4A843" opacity="0.85"/><rect x="0" y="275" width="480" height="15" rx="6" fill="#1a1510" stroke="#D4A843" stroke-width="0.5" stroke-opacity="0.5"/><rect x="185" y="278" width="110" height="5" rx="2.5" fill="#D4A843" opacity="0.15"/></svg>
-        </div>
-        <div class="scroll-stage">
-          <svg viewBox="0 0 480 320" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%"><rect x="20" y="10" width="440" height="265" rx="10" fill="#1a1510" stroke="#D4A843" stroke-width="1.5"/><rect x="30" y="20" width="420" height="245" rx="5" fill="#0a0908"/><circle cx="380" cy="90" r="90" fill="#D4A84310"/><rect x="30" y="20" width="420" height="38" fill="#120e0a"/><line x1="30" y1="58" x2="450" y2="58" stroke="#D4A843" stroke-width="0.5" stroke-opacity="0.3"/><rect x="48" y="30" width="52" height="8" rx="2" fill="#D4A843" opacity="0.9"/><rect x="393" y="30" width="45" height="14" rx="7" fill="#D4A843" opacity="0.85"/><rect x="45" y="68" width="110" height="14" rx="7" fill="#D4A84318" stroke="#D4A843" stroke-width="0.5"/><rect x="52" y="73" width="96" height="4" rx="1" fill="#D4A843" opacity="0.5"/><rect x="45" y="90" width="210" height="22" rx="3" fill="#F0E8D5" opacity="0.85"/><rect x="45" y="118" width="175" height="22" rx="3" fill="#D4A843" opacity="0.9"/><rect x="45" y="150" width="230" height="7" rx="2" fill="#9A8B70" opacity="0.5"/><rect x="45" y="163" width="210" height="7" rx="2" fill="#9A8B70" opacity="0.4"/><rect x="45" y="176" width="170" height="7" rx="2" fill="#9A8B70" opacity="0.3"/><rect x="45" y="197" width="110" height="28" rx="14" fill="#D4A843"/><rect x="165" y="197" width="95" height="28" rx="14" fill="none" stroke="#D4A843" stroke-width="1.5"/><rect x="0" y="275" width="480" height="15" rx="6" fill="#1a1510" stroke="#D4A843" stroke-width="0.5" stroke-opacity="0.5"/><rect x="185" y="278" width="110" height="5" rx="2.5" fill="#D4A843" opacity="0.15"/></svg>
-        </div>
-        <div class="scroll-stage">
-          <svg viewBox="0 0 480 320" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%"><rect x="20" y="10" width="440" height="265" rx="10" fill="#1a1510" stroke="#D4A843" stroke-width="1.5"/><rect x="30" y="20" width="420" height="245" rx="5" fill="#0a0908"/><circle cx="400" cy="80" r="100" fill="#D4A84312"/><circle cx="60" cy="240" r="60" fill="#C1764210"/><rect x="30" y="20" width="420" height="38" fill="#120e0a"/><line x1="30" y1="58" x2="450" y2="58" stroke="#D4A843" stroke-width="0.5" stroke-opacity="0.3"/><rect x="48" y="30" width="52" height="8" rx="2" fill="#D4A843" opacity="0.9"/><rect x="295" y="34" width="38" height="6" rx="2" fill="#9A8B70" opacity="0.5"/><rect x="343" y="34" width="38" height="6" rx="2" fill="#9A8B70" opacity="0.5"/><rect x="393" y="30" width="45" height="14" rx="7" fill="#D4A843" opacity="0.85"/><rect x="45" y="66" width="110" height="13" rx="6" fill="#D4A84318" stroke="#D4A843" stroke-width="0.5"/><rect x="45" y="86" width="200" height="18" rx="3" fill="#F0E8D5" opacity="0.85"/><rect x="45" y="110" width="165" height="18" rx="3" fill="#D4A843" opacity="0.9"/><rect x="45" y="136" width="220" height="6" rx="2" fill="#9A8B70" opacity="0.5"/><rect x="45" y="148" width="200" height="6" rx="2" fill="#9A8B70" opacity="0.4"/><rect x="45" y="163" width="100" height="24" rx="12" fill="#D4A843"/><rect x="153" y="163" width="85" height="24" rx="12" fill="none" stroke="#D4A843" stroke-width="1.5"/><rect x="34" y="200" width="120" height="52" rx="6" fill="#150F08" stroke="#D4A84340" stroke-width="1"/><rect x="42" y="208" width="20" height="20" rx="4" fill="#D4A84330"/><rect x="42" y="234" width="90" height="6" rx="2" fill="#F0E8D5" opacity="0.6"/><rect x="42" y="245" width="70" height="4" rx="2" fill="#9A8B70" opacity="0.4"/><rect x="162" y="200" width="120" height="52" rx="6" fill="#150F08" stroke="#D4A84340" stroke-width="1"/><rect x="170" y="208" width="20" height="20" rx="4" fill="#C1764230"/><rect x="170" y="234" width="90" height="6" rx="2" fill="#F0E8D5" opacity="0.6"/><rect x="170" y="245" width="70" height="4" rx="2" fill="#9A8B70" opacity="0.4"/><rect x="290" y="200" width="120" height="52" rx="6" fill="#150F08" stroke="#D4A84340" stroke-width="1"/><rect x="298" y="208" width="20" height="20" rx="4" fill="#7BAE8230"/><rect x="298" y="234" width="90" height="6" rx="2" fill="#F0E8D5" opacity="0.6"/><rect x="298" y="245" width="70" height="4" rx="2" fill="#9A8B70" opacity="0.4"/><rect x="0" y="275" width="480" height="15" rx="6" fill="#1a1510" stroke="#D4A843" stroke-width="0.5" stroke-opacity="0.5"/><rect x="185" y="278" width="110" height="5" rx="2.5" fill="#D4A843" opacity="0.15"/></svg>
-        </div>
       </div>
     </div>
   </div>
@@ -998,7 +990,7 @@ function setupQuads(img){
     q.style.aspectRatio=ar;
   });
   if(window.innerWidth<820)return;
-  var hero=document.querySelector(".hero");
+  var hero=document.querySelector(".story-track");
   function update(){
     var rect=hero.getBoundingClientRect();
     var scrolled=-rect.top;
@@ -1014,4 +1006,6 @@ function setupQuads(img){
 }
 </script>
 </body></html>
+
+
 
