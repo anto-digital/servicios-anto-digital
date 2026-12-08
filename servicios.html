@@ -978,6 +978,212 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
   <div style="background:#7C3AED;color:#fff;font-size:.68rem;font-weight:700;padding:.2rem .6rem;border-radius:100px;letter-spacing:.04em;white-space:nowrap;box-shadow:0 2px 10px rgba(124,58,237,.4);">Bot · Chateá aquí</div>
 </div>
 
+<script>
+(function(){
+  const toggle = document.getElementById('chat-toggle');
+  const win    = document.getElementById('chat-window');
+  const msgs   = document.getElementById('chat-messages');
+  const opts   = document.getElementById('chat-options');
+  const input  = document.getElementById('chat-input');
+  const send   = document.getElementById('chat-send');
+
+  /* ── árbol de conversación ── */
+  const tree = {
+    start: {
+      bot: '¡Hola! 👋 Soy el asistente de Anto Digital. ¿En qué te puedo ayudar?',
+      options: [
+        { text: '¿Qué servicios ofrecen?',   next: 'servicios'   },
+        { text: '¿Cuánto cuestan?',           next: 'precios'     },
+        { text: '¿Cuánto tarda el proyecto?', next: 'tiempos'     },
+        { text: '¿Cómo funciona la publicidad en Meta?', next: 'publicidad' },
+        { text: 'Quiero hablar con Anto',     next: 'whatsapp'    },
+      ]
+    },
+    servicios: {
+      bot: 'Ofrezco 4 servicios:\n\n1️⃣ Página web · $150 USD — diseño profesional + visibilidad gratuita\n2️⃣ Puesta en marcha digital · $300 USD — página + anuncios en Meta listos\n3️⃣ Gestión con publicidad · $500 inicio + $400/mes\n4️⃣ Pack Completo · $600 inicio + $500/mes\n\n¿Querés saber más de alguno?',
+      options: [
+        { text: 'Servicio 1 · Página web',          next: 'svc1' },
+        { text: 'Servicio 2 · Puesta en marcha',    next: 'svc2' },
+        { text: 'Servicio 3 · Gestión mensual',     next: 'svc3' },
+        { text: 'Servicio 4 · Pack Completo',       next: 'svc4' },
+        { text: 'Volver al inicio',                 next: 'start' },
+      ]
+    },
+    precios: {
+      bot: 'Los precios están en dólares y se abonan en pesos al valor del dólar oficial del día del pago 💵\n\n• Página web: $150 USD\n• Puesta en marcha: $300 USD\n• Gestión mensual: $500 inicio + $400/mes\n• Pack Completo: $600 inicio + $500/mes\n\nEl presupuesto de publicidad va por tu cuenta, directo a Meta.',
+      options: [
+        { text: '¿Cómo se paga?',      next: 'pago'    },
+        { text: 'Quiero un presupuesto', next: 'whatsapp' },
+        { text: 'Volver al inicio',     next: 'start'   },
+      ]
+    },
+    tiempos: {
+      bot: '⏱ Todos los servicios tienen entrega en hasta 7 días desde que tenemos toda la información.\n\nEso incluye el diseño de la página y la configuración inicial de publicidad si forma parte del servicio.',
+      options: [
+        { text: '¿Qué necesito para empezar?', next: 'requisitos' },
+        { text: 'Quiero empezar',              next: 'whatsapp'   },
+        { text: 'Volver al inicio',            next: 'start'      },
+      ]
+    },
+    publicidad: {
+      bot: '📢 En los Servicios 2, 3 y 4 me encargo de todo: creo la cuenta publicitaria, el Pixel de Meta, las campañas y los anuncios.\n\nVos solo ponés el dinero de publicidad directo a Meta — puede ser desde muy poco para empezar.\n\nEl Servicio 1 no incluye publicidad paga, solo visibilidad gratuita.',
+      options: [
+        { text: '¿Cuánto poner de presupuesto en Meta?', next: 'presupuesto_meta' },
+        { text: 'Ver precios de los servicios',          next: 'precios'          },
+        { text: 'Volver al inicio',                      next: 'start'            },
+      ]
+    },
+    presupuesto_meta: {
+      bot: 'Podés arrancar con poco — no hay un mínimo fijo. Lo importante es ser consistente. En la consulta inicial definimos juntos cuánto tiene sentido invertir según tu negocio y tus objetivos.',
+      options: [
+        { text: 'Quiero hacer una consulta', next: 'whatsapp' },
+        { text: 'Volver al inicio',          next: 'start'    },
+      ]
+    },
+    svc1: {
+      bot: '📄 Servicio 1 · Página web · $150 USD\n\n✅ Diseño profesional con imágenes reales\n✅ URL para compartir en redes y WhatsApp\n✅ Se ve bien en celular y computadora\n✅ 5 estrategias de visibilidad gratuita incluidas\n⚠️ Sin publicidad paga\n\nEntrega: hasta 7 días.',
+      options: [
+        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
+        { text: 'Ver otros servicios',            next: 'servicios' },
+        { text: 'Volver al inicio',               next: 'start'    },
+      ]
+    },
+    svc2: {
+      bot: '🚀 Servicio 2 · Puesta en marcha digital · $300 USD\n\n✅ Todo lo del Servicio 1\n✅ Fan Page de Facebook e Instagram profesional\n✅ Pixel de Meta instalado\n✅ Primera campaña configurada y lista\n✅ MercadoPago integrado\n\nEntrega: hasta 7 días.',
+      options: [
+        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
+        { text: 'Ver otros servicios',            next: 'servicios' },
+        { text: 'Volver al inicio',               next: 'start'    },
+      ]
+    },
+    svc3: {
+      bot: '📊 Servicio 3 · Gestión con publicidad · $500 inicio + $400/mes\n\n✅ Todo el Servicio 2\n✅ Gestión mensual de campañas en Meta\n✅ Creación de anuncios con texto e imágenes\n✅ Reporte mensual de resultados\n✅ Ajustes y optimización continua\n\n⚠️ El presupuesto de publicidad va por tu cuenta, directo a Meta.',
+      options: [
+        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
+        { text: 'Ver otros servicios',            next: 'servicios' },
+        { text: 'Volver al inicio',               next: 'start'    },
+      ]
+    },
+    svc4: {
+      bot: '⭐ Pack Completo · $600 inicio + $500/mes\n\n✅ Todo el Servicio 3\n✅ Automatizaciones: respuestas automáticas en WhatsApp e Instagram\n✅ Secuencia de emails automática para nuevos contactos\n✅ Prioridad de atención y soporte extendido\n\nIdeal para escalar sin contratar más personal.',
+      options: [
+        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
+        { text: 'Ver otros servicios',            next: 'servicios' },
+        { text: 'Volver al inicio',               next: 'start'    },
+      ]
+    },
+    pago: {
+      bot: '💳 Se trabaja con 50% al inicio y 50% a la entrega.\n\nAceptamos transferencia bancaria y MercadoPago. También podemos coordinar otras modalidades según el proyecto.',
+      options: [
+        { text: 'Quiero hacer una consulta', next: 'whatsapp' },
+        { text: 'Volver al inicio',          next: 'start'    },
+      ]
+    },
+    requisitos: {
+      bot: 'Solo necesitás:\n\n• Contarme de tu negocio\n• Algunas fotos de tus productos o servicios\n• Decidir qué querés ofrecer\n\nDel resto me encargo yo 😊',
+      options: [
+        { text: 'Quiero empezar ahora', next: 'whatsapp' },
+        { text: 'Volver al inicio',     next: 'start'    },
+      ]
+    },
+    whatsapp: {
+      bot: '¡Perfecto! Escribile a Anto por WhatsApp 👇 Te responde en menos de 24hs y la consulta es sin compromiso.',
+      options: [
+        { text: '💬 Abrir WhatsApp', next: 'wa_link' },
+        { text: 'Volver al inicio',  next: 'start'   },
+      ]
+    },
+    wa_link: { bot: null }
+  };
+
+  let open = false;
+  let started = false;
+
+  toggle.addEventListener('click', () => {
+    open = !open;
+    win.classList.toggle('open', open);
+    if (open && !started) { started = true; renderNode('start'); }
+  });
+
+  function addMsg(text, type) {
+    const d = document.createElement('div');
+    d.className = 'msg ' + type;
+    d.textContent = text;
+    msgs.appendChild(d);
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+
+  function renderNode(key) {
+    if (key === 'wa_link') {
+      window.open('https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20sobre%20los%20servicios%20digitales', '_blank');
+      renderNode('start');
+      return;
+    }
+    const node = tree[key];
+    if (!node) return;
+    opts.innerHTML = '';
+    if (node.bot) {
+      setTimeout(() => {
+        addMsg(node.bot, 'bot');
+        (node.options || []).forEach(o => {
+          const btn = document.createElement('button');
+          btn.className = 'chat-opt';
+          btn.textContent = o.text;
+          btn.addEventListener('click', () => {
+            addMsg(o.text, 'user');
+            opts.innerHTML = '';
+            renderNode(o.next);
+          });
+          opts.appendChild(btn);
+        });
+      }, 300);
+    }
+  }
+
+  /* búsqueda por texto libre */
+  function handleFreeText(txt) {
+    const t = txt.toLowerCase();
+    addMsg(txt, 'user');
+    input.value = '';
+    if (t.includes('precio') || t.includes('cuánto') || t.includes('costo') || t.includes('cuanto')) {
+      renderNode('precios');
+    } else if (t.includes('servicio') || t.includes('qué hacen') || t.includes('ofrecen')) {
+      renderNode('servicios');
+    } else if (t.includes('tarda') || t.includes('tiempo') || t.includes('días') || t.includes('dias')) {
+      renderNode('tiempos');
+    } else if (t.includes('publicidad') || t.includes('meta') || t.includes('anuncio') || t.includes('campaña')) {
+      renderNode('publicidad');
+    } else if (t.includes('pago') || t.includes('cuotas') || t.includes('mercado')) {
+      renderNode('pago');
+    } else if (t.includes('whatsapp') || t.includes('hablar') || t.includes('contacto') || t.includes('anto')) {
+      renderNode('whatsapp');
+    } else {
+      setTimeout(() => {
+        addMsg('No estoy seguro de entenderte 😅 Elegí una opción o escribile directamente a Anto.', 'bot');
+        opts.innerHTML = '';
+        [
+          { text: '¿Qué servicios ofrecen?', next: 'servicios' },
+          { text: '¿Cuánto cuestan?',        next: 'precios'   },
+          { text: 'Hablar con Anto',         next: 'whatsapp'  },
+        ].forEach(o => {
+          const btn = document.createElement('button');
+          btn.className = 'chat-opt';
+          btn.textContent = o.text;
+          btn.addEventListener('click', () => {
+            addMsg(o.text, 'user');
+            opts.innerHTML = '';
+            renderNode(o.next);
+          });
+          opts.appendChild(btn);
+        });
+      }, 300);
+    }
+  }
+
+  send.addEventListener('click', () => { if (input.value.trim()) handleFreeText(input.value.trim()); });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter' && input.value.trim()) handleFreeText(input.value.trim()); });
+})();
+</script>
 
 </body></html>
 
