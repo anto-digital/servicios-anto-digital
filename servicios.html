@@ -992,100 +992,284 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
     start: {
       bot: '¡Hola! 👋 Soy el asistente de Anto Digital. ¿En qué te puedo ayudar?',
       options: [
-        { text: '¿Qué servicios ofrecen?',   next: 'servicios'   },
-        { text: '¿Cuánto cuestan?',           next: 'precios'     },
-        { text: '¿Cuánto tarda el proyecto?', next: 'tiempos'     },
-        { text: '¿Cómo funciona la publicidad en Meta?', next: 'publicidad' },
-        { text: 'Quiero hablar con Anto',     next: 'whatsapp'    },
+        { text: '¿Qué servicios ofrecen?',    next: 'servicios'       },
+        { text: '¿Cuánto cuestan?',           next: 'precios'         },
+        { text: 'Formas de pago y cuotas',    next: 'pagos_menu'      },
+        { text: 'Publicidad en Meta',         next: 'publicidad_menu' },
+        { text: 'Otras preguntas',            next: 'otras_preguntas' },
       ]
     },
+    /* ── SERVICIOS ── */
     servicios: {
-      bot: 'Ofrezco 4 servicios:\n\n1️⃣ Página web · $150 USD — diseño profesional + visibilidad gratuita\n2️⃣ Puesta en marcha digital · $300 USD — página + anuncios en Meta listos\n3️⃣ Gestión con publicidad · $500 inicio + $400/mes\n4️⃣ Pack Completo · $600 inicio + $500/mes\n\n¿Querés saber más de alguno?',
+      bot: 'Ofrezco 4 servicios:\n\n1️⃣ Página web · $150 USD\n2️⃣ Puesta en marcha digital · $300 USD\n3️⃣ Gestión con publicidad · $500 inicio + $400/mes\n4️⃣ Pack Completo · $600 inicio + $500/mes\n\n¿Querés saber más de alguno?',
       options: [
-        { text: 'Servicio 1 · Página web',          next: 'svc1' },
-        { text: 'Servicio 2 · Puesta en marcha',    next: 'svc2' },
-        { text: 'Servicio 3 · Gestión mensual',     next: 'svc3' },
-        { text: 'Servicio 4 · Pack Completo',       next: 'svc4' },
-        { text: 'Volver al inicio',                 next: 'start' },
+        { text: '01 · Página web',       next: 'svc1'  },
+        { text: '02 · Puesta en marcha', next: 'svc2'  },
+        { text: '03 · Gestión mensual',  next: 'svc3'  },
+        { text: '04 · Pack Completo',    next: 'svc4'  },
+        { text: 'Volver al inicio',      next: 'start' },
       ]
     },
-    precios: {
-      bot: 'Los precios están en dólares y se abonan en pesos al valor del dólar oficial del día del pago 💵\n\n• Página web: $150 USD\n• Puesta en marcha: $300 USD\n• Gestión mensual: $500 inicio + $400/mes\n• Pack Completo: $600 inicio + $500/mes\n\nEl presupuesto de publicidad va por tu cuenta, directo a Meta.',
+    svc1: {
+      bot: '📄 Servicio 1 · Página web · $150 USD\n\n✅ Diseño profesional con imágenes reales\n✅ URL para compartir en redes y WhatsApp\n✅ Se ve bien en celular y computadora\n✅ 5 estrategias de visibilidad gratuita incluidas\n⚠️ Sin publicidad paga · solo visibilidad gratuita\n\n⏱ Entrega: hasta 7 días.',
       options: [
-        { text: '¿Cómo se paga?',      next: 'pago'    },
-        { text: 'Quiero un presupuesto', next: 'whatsapp' },
-        { text: 'Volver al inicio',     next: 'start'   },
+        { text: 'Quiero contratar',    next: 'whatsapp'  },
+        { text: 'Ver otros servicios', next: 'servicios' },
+        { text: 'Volver al inicio',    next: 'start'     },
+      ]
+    },
+    svc2: {
+      bot: '🚀 Servicio 2 · Puesta en marcha digital · $300 USD\n\n✅ Todo lo del Servicio 1\n✅ Fan Page de Facebook e Instagram profesional\n✅ Pixel de Meta instalado\n✅ Primera campaña configurada y lista\n✅ MercadoPago integrado\n⚠️ El presupuesto de publicidad va por tu cuenta\n\n⏱ Entrega: hasta 7 días.',
+      options: [
+        { text: 'Quiero contratar',    next: 'whatsapp'  },
+        { text: 'Ver otros servicios', next: 'servicios' },
+        { text: 'Volver al inicio',    next: 'start'     },
+      ]
+    },
+    svc3: {
+      bot: '📊 Servicio 3 · Gestión con publicidad · $500 inicio + $400/mes\n\n✅ Todo el Servicio 2\n✅ Gestión mensual de campañas en Meta\n✅ Creación de anuncios (texto e imágenes)\n✅ Reporte mensual de resultados\n✅ Ajustes y optimización continua\n⚠️ El presupuesto de publicidad va por tu cuenta\n\n⏱ Entrega: hasta 7 días.',
+      options: [
+        { text: 'Quiero contratar',    next: 'whatsapp'  },
+        { text: 'Ver otros servicios', next: 'servicios' },
+        { text: 'Volver al inicio',    next: 'start'     },
+      ]
+    },
+    svc4: {
+      bot: '⭐ Pack Completo · $600 inicio + $500/mes\n\n✅ Todo el Servicio 3\n✅ Respuestas automáticas en WhatsApp e Instagram\n✅ Secuencia de emails automática para nuevos contactos\n✅ Prioridad de atención y soporte extendido\n⚠️ El presupuesto de publicidad va por tu cuenta\n\nIdeal para escalar sin contratar más personal.',
+      options: [
+        { text: 'Quiero contratar',              next: 'whatsapp'        },
+        { text: '¿Qué son las automatizaciones?',next: 'automatizaciones'},
+        { text: 'Ver otros servicios',           next: 'servicios'       },
+        { text: 'Volver al inicio',              next: 'start'           },
+      ]
+    },
+
+    /* ── PRECIOS ── */
+    precios: {
+      bot: 'Los precios están en USD y se abonan en pesos al valor del dólar oficial del día del pago 💵\n\n• Página web: $150 USD\n• Puesta en marcha: $300 USD\n• Gestión mensual: $500 inicio + $400/mes\n• Pack Completo: $600 inicio + $500/mes\n\nEl presupuesto de publicidad no está incluido — va directo a Meta.',
+      options: [
+        { text: 'Formas de pago y cuotas', next: 'pagos_menu' },
+        { text: 'Quiero un presupuesto',   next: 'whatsapp'   },
+        { text: 'Volver al inicio',        next: 'start'      },
+      ]
+    },
+
+    /* ── PAGOS ── */
+    pagos_menu: {
+      bot: '💳 ¿Qué querés saber sobre los pagos?',
+      options: [
+        { text: '¿Cómo se paga el servicio?',        next: 'formas_pago' },
+        { text: '¿Puedo pagar en cuotas?',           next: 'cuotas'      },
+        { text: '¿Qué es el dominio y cuánto sale?', next: 'dominio'     },
+        { text: 'Volver al inicio',                  next: 'start'       },
+      ]
+    },
+    formas_pago: {
+      bot: '💳 Formas de pago aceptadas:\n\n• Transferencia bancaria / alias (sin comisiones, recomendada)\n• MercadoPago pago único con tarjeta (aplica comisión de ~3%)\n\nTodos los servicios se abonan en dos partes: 50% al inicio del proyecto y 50% a la entrega.\n\nPara los servicios mensuales (S3 y S4), la mensualidad se abona al inicio de cada mes.',
+      options: [
+        { text: '¿Puedo pagar en cuotas?', next: 'cuotas'     },
+        { text: 'Quiero contratar',        next: 'whatsapp'   },
+        { text: 'Volver',                  next: 'pagos_menu' },
+      ]
+    },
+    cuotas: {
+      bot: '📅 Ofrezco cuotas propias según el servicio:\n\n• S1 · $150 USD → 100% al inicio\n• S2 · $300 USD → 50% al inicio · 50% a la entrega\n• S3 · $500 inicio → 50% al inicio · 50% a la entrega\n• S4 · $600 inicio → 50% al inicio · 50% a la entrega\n\nAsí no pagás comisiones extra de tarjeta ni dependés de cuotas bancarias.',
+      options: [
+        { text: 'Quiero contratar', next: 'whatsapp'   },
+        { text: 'Volver',           next: 'pagos_menu' },
+        { text: 'Volver al inicio', next: 'start'      },
+      ]
+    },
+    dominio: {
+      bot: '🌐 El dominio es el nombre de tu página en internet, como tunegocio.com o tunegocio.com.ar.\n\nEs completamente opcional: tu página queda publicada online aunque no tengas dominio propio.\n\nSi querés uno personalizado:\n• .com → ~$10-15 USD por año (Namecheap, Hostinger)\n• .com.ar → muy bajo costo en pesos (NIC Argentina)\n\nCuando llegue el momento te explico cómo comprarlo, es muy sencillo.',
+      options: [
+        { text: 'Quiero hacer una consulta', next: 'whatsapp'   },
+        { text: 'Volver',                    next: 'pagos_menu' },
+        { text: 'Volver al inicio',          next: 'start'      },
+      ]
+    },
+
+    /* ── PUBLICIDAD ── */
+    publicidad_menu: {
+      bot: '📢 ¿Qué querés saber sobre la publicidad en Meta?',
+      options: [
+        { text: '¿Cómo funciona la publicidad?',    next: 'publicidad'            },
+        { text: '¿Qué es el Pixel de Meta?',        next: 'pixel'                 },
+        { text: '¿Fotos o videos en los anuncios?', next: 'tipo_anuncios'         },
+        { text: '¿Cómo sé que funciona?',           next: 'resultados_publicidad' },
+        { text: '¿Cuánto presupuesto necesito?',    next: 'presupuesto_meta'      },
+      ]
+    },
+    publicidad: {
+      bot: '📢 En los Servicios 2, 3 y 4 me encargo de todo: creo la cuenta publicitaria, el Pixel de Meta, las campañas y los anuncios.\n\nVos solo ponés el dinero de publicidad directo a Meta — podés arrancar con poco y escalarlo cuando veas resultados.\n\nEl Servicio 1 no incluye publicidad paga, solo 5 estrategias de visibilidad gratuita.',
+      options: [
+        { text: '¿Cuánto presupuesto necesito?', next: 'presupuesto_meta' },
+        { text: '¿Qué tipo de anuncios?',        next: 'tipo_anuncios'   },
+        { text: 'Volver',                        next: 'publicidad_menu' },
+        { text: 'Volver al inicio',              next: 'start'           },
+      ]
+    },
+    pixel: {
+      bot: '📡 El Pixel de Meta es un código que se instala en tu página web y registra lo que hacen los visitantes: si hicieron clic, si compraron, cuánto tiempo estuvieron.\n\nSirve para que Meta aprenda a quién mostrarle tus anuncios y mejore los resultados automáticamente con el tiempo.\n\nYo lo instalo y configuro — no tenés que hacer nada técnico.',
+      options: [
+        { text: '¿Cómo funciona la publicidad?', next: 'publicidad'      },
+        { text: 'Volver',                        next: 'publicidad_menu' },
+        { text: 'Volver al inicio',              next: 'start'           },
+      ]
+    },
+    tipo_anuncios: {
+      bot: '🎥 Los anuncios con video corto (Reels de 15-30 segundos, estilo natural) tienen más alcance y conversión que las imágenes estáticas.\n\nHago los dos formatos: imágenes diseñadas y videos cortos. En la consulta inicial definimos qué funciona mejor según lo que tenés disponible.',
+      options: [
+        { text: '¿Cuánto presupuesto necesito?', next: 'presupuesto_meta' },
+        { text: 'Volver',                        next: 'publicidad_menu'  },
+        { text: 'Volver al inicio',              next: 'start'            },
+      ]
+    },
+    resultados_publicidad: {
+      bot: '📊 En los Servicios 3 y 4 incluyo un reporte mensual: alcance, clics, conversiones y cuánto costó cada resultado.\n\nTe explico los números en palabras simples, sin tecnicismos, para que entiendas exactamente qué está pasando con tu dinero.',
+      options: [
+        { text: '¿Cuánto presupuesto necesito?', next: 'presupuesto_meta' },
+        { text: 'Volver',                        next: 'publicidad_menu'  },
+        { text: 'Volver al inicio',              next: 'start'            },
+      ]
+    },
+    presupuesto_meta: {
+      bot: 'No hay un mínimo fijo — podés arrancar con poco y escalarlo cuando veas resultados.\n\nEn la consulta inicial definimos juntos cuánto tiene sentido invertir según tu tipo de negocio y tus objetivos.',
+      options: [
+        { text: 'Quiero hacer una consulta', next: 'whatsapp'          },
+        { text: 'Volver',                    next: 'publicidad_menu'   },
+        { text: 'Volver al inicio',          next: 'start'             },
+      ]
+    },
+
+    /* ── OTRAS PREGUNTAS ── */
+    otras_preguntas: {
+      bot: '¿Sobre qué querés saber más?',
+      options: [
+        { text: 'Proceso y entrega',           next: 'proceso_menu' },
+        { text: 'Sobre los servicios',         next: 'detalle_menu' },
+        { text: '¿Cuánto tarda el proyecto?',  next: 'tiempos'      },
+        { text: 'Quiero hablar con Anto',      next: 'whatsapp'     },
+        { text: 'Volver al inicio',            next: 'start'        },
       ]
     },
     tiempos: {
-      bot: '⏱ Todos los servicios tienen entrega en hasta 7 días desde que tenemos toda la información.\n\nEso incluye el diseño de la página y la configuración inicial de publicidad si forma parte del servicio.',
+      bot: '⏱ Todos los servicios tienen entrega en hasta 7 días desde que tenemos toda la información.\n\nEso incluye el diseño de la página y la configuración inicial de publicidad si forma parte del servicio contratado.',
       options: [
         { text: '¿Qué necesito para empezar?', next: 'requisitos' },
         { text: 'Quiero empezar',              next: 'whatsapp'   },
         { text: 'Volver al inicio',            next: 'start'      },
       ]
     },
-    publicidad: {
-      bot: '📢 En los Servicios 2, 3 y 4 me encargo de todo: creo la cuenta publicitaria, el Pixel de Meta, las campañas y los anuncios.\n\nVos solo ponés el dinero de publicidad directo a Meta — puede ser desde muy poco para empezar.\n\nEl Servicio 1 no incluye publicidad paga, solo visibilidad gratuita.',
-      options: [
-        { text: '¿Cuánto poner de presupuesto en Meta?', next: 'presupuesto_meta' },
-        { text: 'Ver precios de los servicios',          next: 'precios'          },
-        { text: 'Volver al inicio',                      next: 'start'            },
-      ]
-    },
-    presupuesto_meta: {
-      bot: 'Podés arrancar con poco — no hay un mínimo fijo. Lo importante es ser consistente. En la consulta inicial definimos juntos cuánto tiene sentido invertir según tu negocio y tus objetivos.',
-      options: [
-        { text: 'Quiero hacer una consulta', next: 'whatsapp' },
-        { text: 'Volver al inicio',          next: 'start'    },
-      ]
-    },
-    svc1: {
-      bot: '📄 Servicio 1 · Página web · $150 USD\n\n✅ Diseño profesional con imágenes reales\n✅ URL para compartir en redes y WhatsApp\n✅ Se ve bien en celular y computadora\n✅ 5 estrategias de visibilidad gratuita incluidas\n⚠️ Sin publicidad paga\n\nEntrega: hasta 7 días.',
-      options: [
-        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
-        { text: 'Ver otros servicios',            next: 'servicios' },
-        { text: 'Volver al inicio',               next: 'start'    },
-      ]
-    },
-    svc2: {
-      bot: '🚀 Servicio 2 · Puesta en marcha digital · $300 USD\n\n✅ Todo lo del Servicio 1\n✅ Fan Page de Facebook e Instagram profesional\n✅ Pixel de Meta instalado\n✅ Primera campaña configurada y lista\n✅ MercadoPago integrado\n\nEntrega: hasta 7 días.',
-      options: [
-        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
-        { text: 'Ver otros servicios',            next: 'servicios' },
-        { text: 'Volver al inicio',               next: 'start'    },
-      ]
-    },
-    svc3: {
-      bot: '📊 Servicio 3 · Gestión con publicidad · $500 inicio + $400/mes\n\n✅ Todo el Servicio 2\n✅ Gestión mensual de campañas en Meta\n✅ Creación de anuncios con texto e imágenes\n✅ Reporte mensual de resultados\n✅ Ajustes y optimización continua\n\n⚠️ El presupuesto de publicidad va por tu cuenta, directo a Meta.',
-      options: [
-        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
-        { text: 'Ver otros servicios',            next: 'servicios' },
-        { text: 'Volver al inicio',               next: 'start'    },
-      ]
-    },
-    svc4: {
-      bot: '⭐ Pack Completo · $600 inicio + $500/mes\n\n✅ Todo el Servicio 3\n✅ Automatizaciones: respuestas automáticas en WhatsApp e Instagram\n✅ Secuencia de emails automática para nuevos contactos\n✅ Prioridad de atención y soporte extendido\n\nIdeal para escalar sin contratar más personal.',
-      options: [
-        { text: 'Quiero contratar este servicio', next: 'whatsapp' },
-        { text: 'Ver otros servicios',            next: 'servicios' },
-        { text: 'Volver al inicio',               next: 'start'    },
-      ]
-    },
-    pago: {
-      bot: '💳 Se trabaja con 50% al inicio y 50% a la entrega.\n\nAceptamos transferencia bancaria y MercadoPago. También podemos coordinar otras modalidades según el proyecto.',
-      options: [
-        { text: 'Quiero hacer una consulta', next: 'whatsapp' },
-        { text: 'Volver al inicio',          next: 'start'    },
-      ]
-    },
     requisitos: {
-      bot: 'Solo necesitás:\n\n• Contarme de tu negocio\n• Algunas fotos de tus productos o servicios\n• Decidir qué querés ofrecer\n\nDel resto me encargo yo 😊',
+      bot: 'Solo necesitás:\n\n• Contarme de tu negocio (qué vendés, a quién)\n• Algunas fotos de tus productos o servicios\n• Decidir qué querés ofrecer online\n\nDel resto me encargo yo 😊',
       options: [
         { text: 'Quiero empezar ahora', next: 'whatsapp' },
         { text: 'Volver al inicio',     next: 'start'    },
       ]
     },
+    proceso_menu: {
+      bot: '¿Qué querés saber sobre el proceso?',
+      options: [
+        { text: '¿Necesito tener redes sociales?',        next: 'redes_sociales' },
+        { text: '¿Las fotos las pongo yo?',               next: 'fotos'          },
+        { text: '¿Qué pasa si no me gusta el resultado?', next: 'no_me_gusta'    },
+        { text: '¿Necesito un negocio formal?',           next: 'negocio_formal' },
+        { text: '¿Trabajan fuera de Argentina?',          next: 'fuera_argentina'},
+      ]
+    },
+    redes_sociales: {
+      bot: 'No es obligatorio tener redes sociales para empezar.\n\nCon el Servicio 1 (Página web) arrancás sin nada previo.\n\nPara los Servicios 2, 3 y 4, yo creo la Fan Page de Facebook y el perfil de Instagram si no los tenés. Arrancamos desde cero sin problema.',
+      options: [
+        { text: 'Ver los servicios', next: 'servicios'    },
+        { text: 'Volver',            next: 'proceso_menu' },
+        { text: 'Volver al inicio',  next: 'start'        },
+      ]
+    },
+    fotos: {
+      bot: '📷 Las fotos de tu negocio las ponés vos — te pido que me mandes algunas imágenes de tus productos, servicios o del local.\n\nSi no tenés fotos de buena calidad, no hay problema: te explico cómo sacarlas con el celular, o trabajamos con lo que tenés.',
+      options: [
+        { text: '¿Qué más necesito?', next: 'requisitos'  },
+        { text: 'Volver',             next: 'proceso_menu'},
+        { text: 'Volver al inicio',   next: 'start'       },
+      ]
+    },
+    no_me_gusta: {
+      bot: 'El proyecto incluye rondas de revisión antes de publicar — te muestro avances y ajustamos lo que necesitás durante el proceso.\n\nUna vez que das el OK final, el proyecto está entregado. Por eso trabajamos las correcciones en el camino, no al final.',
+      options: [
+        { text: 'Consultar revisiones incluidas', next: 'whatsapp'    },
+        { text: 'Volver',                         next: 'proceso_menu'},
+        { text: 'Volver al inicio',               next: 'start'       },
+      ]
+    },
+    negocio_formal: {
+      bot: 'No hace falta que tu negocio esté inscripto o tengas monotributo para contratar.\n\nTrabajo con emprendedores en cualquier etapa: desde quienes recién arrancan hasta negocios ya establecidos. Lo único que necesitás es tener algo para ofrecer.',
+      options: [
+        { text: 'Quiero hacer una consulta', next: 'whatsapp'    },
+        { text: 'Volver',                    next: 'proceso_menu'},
+        { text: 'Volver al inicio',          next: 'start'       },
+      ]
+    },
+    fuera_argentina: {
+      bot: '🌍 Trabajo 100% online para toda Argentina.\n\nPara clientes fuera del país, consultame directamente porque los precios y formas de pago pueden variar.',
+      options: [
+        { text: 'Consultar',        next: 'whatsapp'    },
+        { text: 'Volver',           next: 'proceso_menu'},
+        { text: 'Volver al inicio', next: 'start'       },
+      ]
+    },
+    detalle_menu: {
+      bot: '¿Qué querés saber?',
+      options: [
+        { text: '¿Puedo ver ejemplos de trabajo?',    next: 'portfolio'        },
+        { text: '¿La página queda mía?',              next: 'pagina_mia'       },
+        { text: '¿Qué son las automatizaciones?',     next: 'automatizaciones' },
+        { text: '¿Puedo empezar con S1 y subir?',    next: 'subir_servicio'   },
+        { text: '¿Puedo pausar el servicio mensual?', next: 'pausar_mensual'   },
+      ]
+    },
+    portfolio: {
+      bot: '💼 Podés ver uno de mis proyectos reales:\n👉 el-nino-que-no-sano.vercel.app\n\nEs una página de ventas con MercadoPago y Pixel de Meta integrado — exactamente lo que hago para mis clientes.',
+      options: [
+        { text: 'Quiero algo así', next: 'whatsapp'    },
+        { text: 'Volver',          next: 'detalle_menu'},
+        { text: 'Volver al inicio',next: 'start'       },
+      ]
+    },
+    pagina_mia: {
+      bot: '✅ Sí, la página queda tuya. Vos sos el dueño del contenido y del dominio (si compraste uno).\n\nSi en algún momento dejamos de trabajar juntos, la página sigue online y es completamente tuya. No hay ningún tipo de retención.',
+      options: [
+        { text: 'Quiero contratar', next: 'whatsapp'    },
+        { text: 'Volver',           next: 'detalle_menu'},
+        { text: 'Volver al inicio', next: 'start'       },
+      ]
+    },
+    automatizaciones: {
+      bot: '🤖 Las automatizaciones del Pack Completo incluyen:\n\n• Respuestas automáticas en WhatsApp e Instagram cuando alguien te escribe\n• Secuencia de emails automática para nuevos contactos\n\nEs como tener un asistente digital 24/7 que responde por vos mientras atendés tu negocio.',
+      options: [
+        { text: 'Ver el Pack Completo', next: 'svc4'        },
+        { text: 'Volver',               next: 'detalle_menu'},
+        { text: 'Volver al inicio',     next: 'start'       },
+      ]
+    },
+    subir_servicio: {
+      bot: '📈 Sí, podés empezar con el Servicio 1 (Página web) y después subir a uno con publicidad.\n\nCuando hagas el upgrade se reutiliza la página que ya tenés — no empezamos de cero. Consultame y vemos la mejor forma de hacerlo.',
+      options: [
+        { text: 'Consultar opciones', next: 'whatsapp'    },
+        { text: 'Volver',             next: 'detalle_menu'},
+        { text: 'Volver al inicio',   next: 'start'       },
+      ]
+    },
+    pausar_mensual: {
+      bot: 'Si necesitás pausar el servicio mensual, hablalo con Anto con al menos una semana de anticipación.\n\nNo hay contratos de permanencia mínima — podés pausar o cancelar cuando necesitás. Lo importante es coordinarlo con tiempo.',
+      options: [
+        { text: 'Consultar',        next: 'whatsapp'    },
+        { text: 'Volver',           next: 'detalle_menu'},
+        { text: 'Volver al inicio', next: 'start'       },
+      ]
+    },
+
+    /* ── WHATSAPP ── */
     whatsapp: {
       bot: '¡Perfecto! Escribile a Anto por WhatsApp 👇 Te responde en menos de 24hs y la consulta es sin compromiso.',
       options: [
@@ -1145,16 +1329,34 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
     const t = txt.toLowerCase();
     addMsg(txt, 'user');
     input.value = '';
-    if (t.includes('precio') || t.includes('cuánto') || t.includes('costo') || t.includes('cuanto')) {
+    if (t.includes('precio') || t.includes('cuánto') || t.includes('cuanto') || t.includes('costo') || t.includes('vale')) {
       renderNode('precios');
-    } else if (t.includes('servicio') || t.includes('qué hacen') || t.includes('ofrecen')) {
+    } else if (t.includes('servicio') || t.includes('ofrecen') || t.includes('qué hacen')) {
       renderNode('servicios');
-    } else if (t.includes('tarda') || t.includes('tiempo') || t.includes('días') || t.includes('dias')) {
+    } else if (t.includes('tarda') || t.includes('tiempo') || t.includes('días') || t.includes('dias') || t.includes('cuand')) {
       renderNode('tiempos');
-    } else if (t.includes('publicidad') || t.includes('meta') || t.includes('anuncio') || t.includes('campaña')) {
-      renderNode('publicidad');
-    } else if (t.includes('pago') || t.includes('cuotas') || t.includes('mercado')) {
-      renderNode('pago');
+    } else if (t.includes('pixel')) {
+      renderNode('pixel');
+    } else if (t.includes('publicidad') || t.includes('meta') || t.includes('anuncio') || t.includes('campaña') || t.includes('facebook') || t.includes('instagram')) {
+      renderNode('publicidad_menu');
+    } else if (t.includes('dominio') || t.includes('.com')) {
+      renderNode('dominio');
+    } else if (t.includes('cuota') || t.includes('parcial') || t.includes('mitad')) {
+      renderNode('cuotas');
+    } else if (t.includes('pago') || t.includes('transferencia') || t.includes('mercado') || t.includes('cobro')) {
+      renderNode('formas_pago');
+    } else if (t.includes('foto') || t.includes('imagen')) {
+      renderNode('fotos');
+    } else if (t.includes('redes') || t.includes('red social')) {
+      renderNode('redes_sociales');
+    } else if (t.includes('automatiz') || t.includes('respuesta auto')) {
+      renderNode('automatizaciones');
+    } else if (t.includes('resultado') || t.includes('reporte') || t.includes('funciona')) {
+      renderNode('resultados_publicidad');
+    } else if (t.includes('pausar') || t.includes('cancelar') || t.includes('parar')) {
+      renderNode('pausar_mensual');
+    } else if (t.includes('mia') || t.includes('mía') || t.includes('propietario')) {
+      renderNode('pagina_mia');
     } else if (t.includes('whatsapp') || t.includes('hablar') || t.includes('contacto') || t.includes('anto')) {
       renderNode('whatsapp');
     } else {
@@ -1183,6 +1385,7 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
   send.addEventListener('click', () => { if (input.value.trim()) handleFreeText(input.value.trim()); });
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && input.value.trim()) handleFreeText(input.value.trim()); });
 })();
+
 </script>
 
 </body></html>
