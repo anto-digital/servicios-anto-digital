@@ -89,9 +89,9 @@ h1{font-family:var(--fd);font-size:clamp(2.3rem,5.5vw,3.5rem);font-weight:700;li
 
 /* hero visual */
 .hero-visual{display:none;justify-content:center;align-items:center}
-@media(min-width:820px){.hero-visual{display:flex;align-self:stretch;align-items:stretch}}
-.hero-video-wrap{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--cb);box-shadow:0 24px 80px rgba(0,0,0,.5);width:100%}
-.hero-video-wrap video{display:block;width:100%;height:100%;object-fit:cover;min-height:340px}
+@media(min-width:820px){.hero-visual{display:flex}}
+.hero-video-wrap{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--cb);box-shadow:0 24px 80px rgba(0,0,0,.5)}
+.hero-video-wrap video{display:block;width:100%;max-width:500px;height:auto}
 
 /* ── SERVICIOS GRID ── */
 .svc-grid{display:grid;gap:1.25rem;margin-top:2.75rem}
