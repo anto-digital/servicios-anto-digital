@@ -72,7 +72,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(14,12,9,.85);backdrop-filt
 @keyframes blink{0%,100%{opacity:1;box-shadow:0 0 6px #22D483}50%{opacity:.5;box-shadow:none}}
 
 /* ── HERO ── */
-.hero{position:relative;overflow:hidden;margin-top:0;padding-top:6rem;padding-bottom:6rem;background:var(--bg)}
+.hero{position:relative;overflow:hidden;margin-top:0;padding-top:5rem;padding-bottom:5rem;background:var(--bg)}
 .hero-orb{position:absolute;border-radius:50%;filter:blur(100px);pointer-events:none;opacity:.55}
 .orb1{width:600px;height:600px;background:radial-gradient(circle,#D4A84330,transparent 70%);top:-200px;right:-100px}
 .orb2{width:400px;height:400px;background:radial-gradient(circle,#C1764228,transparent 70%);bottom:-100px;left:-80px}
@@ -89,9 +89,9 @@ h1{font-family:var(--fd);font-size:clamp(2.3rem,5.5vw,3.5rem);font-weight:700;li
 
 /* hero visual */
 .hero-visual{display:none;justify-content:center;align-items:center}
-@media(min-width:820px){.hero-visual{display:flex}}
+@media(min-width:820px){.hero-visual{display:flex;align-self:stretch;align-items:stretch}}
 .hero-video-wrap{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--cb);box-shadow:0 24px 80px rgba(0,0,0,.5);width:100%}
-.hero-video-wrap video{display:block;width:100%;max-width:480px;height:auto}
+.hero-video-wrap video{display:block;width:100%;height:100%;object-fit:cover;min-height:340px}
 
 /* ── SERVICIOS GRID ── */
 .svc-grid{display:grid;gap:1.25rem;margin-top:2.75rem}
