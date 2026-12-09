@@ -859,7 +859,7 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
       </details>
       <details class="faq-item">
         <summary>¿Puedo pagar en cuotas?</summary>
-        <p>Sí. El pago inicial del proyecto se divide en 50% al inicio y 50% a la entrega. La mensualidad de los Servicios 3 y 4 es un pago fijo y completo cada mes — esa parte no se divide. Consultame si necesitás coordinar otra modalidad.</p>
+        <p>Sí. El pago inicial del proyecto se divide en 50% al inicio y 50% a la entrega. La mensualidad de los Servicios 3 y 4 es un pago fijo y completo cada mes — esa parte no se divide. Para el Pack Completo (Servicio 4, el de mayor inversión inicial), si necesitás dividir el pago inicial en 3 partes en vez de 2, escribime y lo coordinamos.</p>
       </details>
       <details class="faq-item">
         <summary>¿La publicidad en Meta la manejo yo o vos?</summary>
@@ -1009,7 +1009,7 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
       ]
     },
     svc2: {
-      bot: '🚀 Servicio 2 · Puesta en marcha digital · $300 USD\n\n✅ Todo lo del Servicio 1\n✅ Fan Page de Facebook e Instagram profesional\n✅ Pixel de Meta instalado\n✅ Primera campaña configurada y lista\n✅ MercadoPago integrado\n⚠️ El presupuesto de publicidad va por tu cuenta\n\n⏱ Entrega: hasta 7 días.',
+      bot: '🚀 Servicio 2 · Puesta en marcha digital · $300 USD\n\n✅ Todo lo del Servicio 1\n✅ Fan Page de Facebook e Instagram profesional\n✅ Pixel de Meta instalado\n✅ Primera campaña configurada y lista\n✅ MercadoPago integrado\n⚠️ Vos gestionás tus propias campañas\n⚠️ El presupuesto de publicidad va por tu cuenta\n\n⏱ Entrega: hasta 7 días.',
       options: [
         { text: 'Quiero contratar',    next: 'whatsapp'  },
         { text: 'Ver otros servicios', next: 'servicios' },
@@ -1055,7 +1055,7 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
       ]
     },
     formas_pago: {
-      bot: '💳 Formas de pago aceptadas:\n\n• Transferencia bancaria / alias (sin comisiones, recomendada)\n• MercadoPago pago único con tarjeta (aplica comisión de ~3%)\n\nEl pago inicial del proyecto se divide en dos partes: 50% al arrancar y 50% a la entrega.\n\nLa mensualidad (S3 y S4) es un pago fijo y completo al inicio de cada mes — no se divide.',
+      bot: '💳 Formas de pago aceptadas:\n\n• Transferencia bancaria / alias (sin comisiones, recomendada)\n• MercadoPago pago único con tarjeta (aplica comisión de ~3%)\n\nEl pago inicial del proyecto se divide en dos partes: 50% al arrancar y 50% a la entrega.\n\nLa mensualidad (Servicio 3 y Servicio 4) es un pago fijo y completo al inicio de cada mes — no se divide.',
       options: [
         { text: '¿Puedo pagar en cuotas?', next: 'cuotas'     },
         { text: 'Quiero contratar',        next: 'whatsapp'   },
@@ -1063,7 +1063,7 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
       ]
     },
     cuotas: {
-      bot: '📅 Las cuotas aplican solo al pago inicial del proyecto:\n\n• S1 · $150 USD → 100% al inicio\n• S2 · $300 USD → 50% al inicio · 50% a la entrega\n• S3 · $500 inicio → 50% al inicio · 50% a la entrega\n• S4 · $600 inicio → 50% al inicio · 50% a la entrega\n\n⚠️ La mensualidad (S3 y S4) es un pago fijo y completo al inicio de cada mes — esa parte no se divide.',
+      bot: '📅 Las cuotas aplican solo al pago inicial del proyecto:\n\n• Servicio 1 · $150 USD → 100% al inicio\n• Servicio 2 · $300 USD → 50% al inicio · 50% a la entrega\n• Servicio 3 · $500 inicio → 50% al inicio · 50% a la entrega\n• Servicio 4 · $600 inicio → 50% al inicio · 50% a la entrega (o 3 partes si lo necesitás)\n\n⚠️ La mensualidad (Servicio 3 y Servicio 4) es un pago fijo y completo al inicio de cada mes — esa parte no se divide.',
       options: [
         { text: 'Quiero contratar', next: 'whatsapp'   },
         { text: 'Volver',           next: 'pagos_menu' },
@@ -1091,7 +1091,7 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
       ]
     },
     publicidad: {
-      bot: '📢 En los Servicios 2, 3 y 4 me encargo de todo: creo la cuenta publicitaria, el Pixel de Meta, las campañas y los anuncios.\n\nVos solo ponés el dinero de publicidad directo a Meta — podés arrancar con poco y escalarlo cuando veas resultados.\n\nEl Servicio 1 no incluye publicidad paga, solo 5 estrategias de visibilidad gratuita.',
+      bot: '📢 Depende del servicio:\n\n• Servicio 1: sin publicidad paga, solo visibilidad gratuita.\n• Servicio 2: yo configuro todo (Fanpage, Pixel, página), pero vos gestionás tus propias campañas.\n• Servicio 3 y 4: yo me encargo de todo — creo y gestiono las campañas, ajusto públicos y anuncios, y te entrego reporte mensual.\n\nVos siempre ponés el dinero de publicidad directo a Meta.',
       options: [
         { text: '¿Cuánto presupuesto necesito?', next: 'presupuesto_meta' },
         { text: '¿Qué tipo de anuncios?',        next: 'tipo_anuncios'   },
@@ -1214,7 +1214,7 @@ details.faq-item p { font-size: .95rem; color: var(--fg2); line-height: 1.75; ma
         { text: '¿Puedo ver ejemplos de trabajo?',    next: 'portfolio'        },
         { text: '¿La página queda mía?',              next: 'pagina_mia'       },
         { text: '¿Qué son las automatizaciones?',     next: 'automatizaciones' },
-        { text: '¿Puedo empezar con S1 y subir?',    next: 'subir_servicio'   },
+        { text: '¿Puedo empezar con el Servicio 1 y subir?', next: 'subir_servicio' },
         { text: '¿Puedo pausar el servicio mensual?', next: 'pausar_mensual'   },
       ]
     },
