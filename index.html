@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anto Digital — Presencia digital completa para tu negocio</title>
+<meta name="description" content="Diseño tu sitio web, configuro tus redes y gestiono tu publicidad en Meta. Resultados medibles para emprendedores y empresas de toda Argentina.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg:   #0E0C09;
+  --bg2:  #150F08;
+  --card: rgba(255,240,210,.03);
+  --cb:   rgba(196,144,58,.12);
+  --fg:   #F0E8D5;
+  --fg2:  #9A8B70;
+  --fg3:  #5C5040;
+  --a1:   #D4A843;
+  --a2:   #C17642;
+  --a3:   #7BAE82;
+  --grn:  #5A9960;
+  --warn: #D4813A;
+  --div:  rgba(212,168,67,.08);
+  --fb: 'Inter', system-ui, sans-serif;
+  --fd: 'Playfair Display', Georgia, serif;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#FBF8F3;--bg2:#F4EDE2;--card:rgba(255,250,242,.95);--cb:rgba(160,110,30,.15);--fg:#1A1208;--fg2:#5C4A30;--fg3:#9A8470;--a1:#8B5E18;--a2:#8B4F28;--a3:#3A6B42;--grn:#2D6B30;--warn:#B86020;--div:rgba(139,94,24,.12);color-scheme:light}}
+:root[data-theme="light"]{--bg:#FBF8F3;--bg2:#F4EDE2;--card:rgba(255,250,242,.95);--cb:rgba(160,110,30,.15);--fg:#1A1208;--fg2:#5C4A30;--fg3:#9A8470;--a1:#8B5E18;--a2:#8B4F28;--a3:#3A6B42;--grn:#2D6B30;--warn:#B86020;--div:rgba(139,94,24,.12);color-scheme:light}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--fb);background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;z-index:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:.022;pointer-events:none}
+img{max-width:100%}
+
+/* ── NAV ── */
+nav{position:sticky;top:0;z-index:100;background:rgba(14,12,9,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--div)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;height:60px;gap:1rem}
+.nav-logo{font-family:var(--fd);font-size:1.2rem;font-weight:700;color:var(--fg);text-decoration:none;white-space:nowrap;background:linear-gradient(135deg,var(--a1),var(--a2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-links{display:none;gap:1.75rem}
+.nav-links a{color:var(--fg2);text-decoration:none;font-size:.88rem;font-weight:500;transition:color .15s}
+.nav-links a:hover{color:var(--fg)}
+@media(min-width:640px){.nav-links{display:flex}}
+.nav-cta{display:inline-flex;align-items:center;gap:.4rem;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;font-size:.82rem;font-weight:600;padding:.45rem 1rem;border-radius:8px;text-decoration:none;white-space:nowrap;transition:opacity .15s}
+.nav-cta:hover{opacity:.88}
+.nav-cta svg{flex-shrink:0}
+
+/* ── UTILS ── */
+.wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.wrap-wide{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.sec{padding-block:3.5rem;border-top:1px solid var(--div)}
+.sec-alt{padding-block:3.5rem;border-top:1px solid var(--div);background:linear-gradient(160deg,rgba(79,126,255,.04) 0%,rgba(139,92,246,.04) 50%,rgba(6,182,212,.03) 100%),var(--bg2)}
+.ey{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.6rem}
+.ey::before{content:'';width:16px;height:2px;background:linear-gradient(90deg,var(--a1),var(--a2));border-radius:2px}
+.sh{font-family:var(--fd);font-size:clamp(1.75rem,3.5vw,2.3rem);font-weight:600;line-height:1.2;letter-spacing:-.01em;text-wrap:balance;margin-bottom:.7rem}
+.sp{font-size:1rem;color:var(--fg2);line-height:1.8;max-width:520px}
+.grad{background:linear-gradient(135deg,var(--a1) 0%,var(--a2) 50%,var(--a3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* ── BOTONES ── */
+.btn{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--fb);font-weight:600;font-size:.96rem;padding:.8rem 1.65rem;border-radius:10px;text-decoration:none;cursor:pointer;transition:all .18s;white-space:nowrap;position:relative;overflow:hidden;border:none}
+.btn-glow{background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;box-shadow:0 0 0 1px rgba(212,168,67,.4),0 4px 24px rgba(212,168,67,.25)}
+.btn-glow:hover{box-shadow:0 0 0 1px rgba(212,168,67,.6),0 8px 36px rgba(212,168,67,.4);transform:translateY(-1px)}
+.btn-glass{background:rgba(255,255,255,.05);color:var(--fg2);border:1px solid var(--cb)!important;backdrop-filter:blur(8px)}
+.btn-glass:hover{background:rgba(255,255,255,.09);color:var(--fg);border-color:rgba(255,255,255,.18)!important}
+.btn-wa{display:inline-flex;align-items:center;gap:.5rem;background:#25D366;color:#fff;font-size:.9rem;font-weight:600;padding:.7rem 1.4rem;border-radius:10px;text-decoration:none;transition:all .18s}
+.btn-wa:hover{background:#1db954;transform:translateY(-1px);box-shadow:0 6px 20px rgba(37,211,102,.35)}
+
+/* ── CHIP ── */
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(196,144,58,.6);background:rgba(196,144,58,.18);color:var(--fg);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .9rem;border-radius:100px;width:fit-content;backdrop-filter:blur(8px)}
+.dot{width:6px;height:6px;background:#22D483;border-radius:50%;animation:blink 2.5s ease-in-out infinite;box-shadow:0 0 6px #22D483}
+@keyframes blink{0%,100%{opacity:1;box-shadow:0 0 6px #22D483}50%{opacity:.5;box-shadow:none}}
+
+/* ── HERO ── */
+.hero{position:relative;overflow:hidden;margin-top:0;padding-top:4rem;padding-bottom:4rem;background:var(--bg)}
+.hero-orb{position:absolute;border-radius:50%;filter:blur(100px);pointer-events:none;opacity:.55}
+.orb1{width:600px;height:600px;background:radial-gradient(circle,#D4A84330,transparent 70%);top:-200px;right:-100px}
+.orb2{width:400px;height:400px;background:radial-gradient(circle,#C1764228,transparent 70%);bottom:-100px;left:-80px}
+.hero-grid{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(196,144,58,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(196,144,58,.04) 1px,transparent 1px);background-size:50px 50px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 100%)}
+.hero-inner{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));display:grid;gap:2.25rem;align-items:center}
+@media(min-width:820px){.hero-inner{grid-template-columns:1fr 1fr;gap:3rem}}
+.hero-text{display:grid;gap:2rem}
+h1{font-family:var(--fd);font-size:clamp(2.3rem,5.5vw,3.5rem);font-weight:700;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+.hero-p{font-size:1.1rem;color:var(--fg2);line-height:1.8;max-width:540px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:.6rem 2rem;padding-top:.75rem;border-top:1px solid var(--div)}
+.hstat{display:flex;align-items:center;gap:.5rem;font-size:.88rem;color:var(--fg2)}
+.hstat svg{color:var(--grn);flex-shrink:0}
+
+/* hero visual */
+.hero-visual{display:none;justify-content:center;align-items:center}
+@media(min-width:820px){.hero-visual{display:flex}}
+.hero-video-wrap{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--cb);box-shadow:0 24px 80px rgba(0,0,0,.5)}
+.hero-video-wrap video{display:block;width:100%;max-width:420px;height:auto}
+
+/* ── SERVICIOS GRID ── */
+.svc-grid{display:grid;gap:1.25rem;margin-top:2.75rem}
+@media(min-width:620px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.svc-grid{grid-template-columns:1fr 1fr 1fr 1fr}}
+
+.svc-card{position:relative;background:var(--card);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--cb);border-radius:20px;padding:1.75rem;display:flex;flex-direction:column;gap:1rem;transition:border-color .2s,transform .2s}
+.svc-card:hover{border-color:rgba(212,168,67,.4);transform:translateY(-3px)}
+.svc-card.feat{border-color:rgba(212,168,67,.35);background:linear-gradient(145deg,rgba(212,168,67,.06),rgba(193,118,66,.04))}
+.svc-num{font-size:.72rem;font-weight:700;letter-spacing:.15em;color:var(--fg3)}
+.svc-ico{width:52px;height:52px;border-radius:12px;overflow:hidden;border:1px solid var(--cb);display:flex;align-items:center;justify-content:center}
+.svc-ico img{width:100%;height:100%;object-fit:cover}
+.pill{display:inline-flex;align-items:center;gap:.35rem;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .6rem;border-radius:100px;background:linear-gradient(135deg,rgba(212,168,67,.2),rgba(193,118,66,.15));border:1px solid rgba(212,168,67,.4);color:var(--a1)}
+.svc-name{font-family:var(--fd);font-size:1.1rem;font-weight:600;line-height:1.3}
+.svc-desc{font-size:.88rem;color:var(--fg2);line-height:1.7;flex:1}
+.svc-items{display:grid;gap:.45rem}
+.si{display:flex;align-items:flex-start;gap:.5rem;font-size:.82rem;line-height:1.5}
+.si.ok{color:var(--fg2)}
+.si.ok svg{color:var(--grn);flex-shrink:0;margin-top:1px}
+.si.warn{color:var(--warn)}
+.si.warn svg{flex-shrink:0;margin-top:1px}
+.svc-actions{display:flex;flex-direction:column;gap:.5rem;margin-top:.5rem}
+.btn-ver{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;font-size:.85rem;font-weight:600;padding:.6rem 1rem;border-radius:8px;text-decoration:none;transition:all .18s}
+.btn-ver:hover{opacity:.88;transform:translateY(-1px)}
+.btn-consultar{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;background:rgba(255,255,255,.04);color:var(--fg2);font-size:.85rem;font-weight:500;padding:.6rem 1rem;border-radius:8px;text-decoration:none;border:1px solid var(--cb);transition:all .18s}
+.btn-consultar:hover{background:rgba(255,255,255,.08);color:var(--fg)}
+
+/* ── DIFERENCIAL ── */
+.dif-grid{display:grid;gap:1.25rem;margin-top:2.25rem}
+@media(min-width:640px){.dif-grid{grid-template-columns:1fr 1fr 1fr}}
+.dif-card{background:var(--card);border:1px solid var(--cb);border-radius:16px;padding:1.5rem;display:flex;flex-direction:column;gap:.75rem}
+.dif-icon{font-size:1.6rem}
+.dif-title{font-family:var(--fd);font-size:1rem;font-weight:600}
+.dif-desc{font-size:.86rem;color:var(--fg2);line-height:1.7}
+
+/* ── PORTFOLIO ── */
+.port-placeholder{background:var(--card);border:1px dashed var(--cb);border-radius:20px;padding:3rem;text-align:center;margin-top:2.25rem;display:flex;flex-direction:column;align-items:center;gap:1rem}
+.port-placeholder svg{opacity:.3}
+.port-placeholder p{color:var(--fg3);font-size:.9rem}
+
+/* ── REVIEWS ── */
+.reviews-grid{display:grid;gap:1rem;margin-top:2.25rem}
+@media(min-width:720px){.reviews-grid{grid-template-columns:1fr 1fr 1fr}}
+.review-card{background:var(--card);border:1px solid var(--cb);border-radius:16px;padding:1.4rem;display:flex;flex-direction:column;gap:.85rem}
+.review-stars{color:var(--a1);font-size:.9rem;letter-spacing:1px}
+.review-text{font-size:.86rem;color:var(--fg2);line-height:1.75}
+.review-author{display:flex;align-items:center;gap:.7rem;padding-top:.5rem;border-top:1px solid var(--div)}
+.review-avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a2));display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;color:#fff;flex-shrink:0}
+.review-name{font-weight:600;font-size:.88rem}
+.review-role{font-size:.75rem;color:var(--fg3)}
+
+/* ── SOBRE MÍ ── */
+.sobre-grid{display:grid;gap:2.5rem;align-items:start;margin-top:2.25rem}
+@media(min-width:720px){.sobre-grid{grid-template-columns:auto 1fr}}
+.sobre-foto{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:center top;border:3px solid rgba(212,168,67,.4);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.sobre-foto:hover{transform:scale(1.04);box-shadow:0 8px 24px rgba(212,168,67,.35)}
+.sobre-text p{font-size:.96rem;color:var(--fg2);line-height:1.85;margin-bottom:1rem}
+.sobre-text p:last-child{margin-bottom:0}
+.sobre-quote{font-size:.96rem;color:var(--a1);font-weight:600;font-style:italic;line-height:1.75;margin-bottom:1.5rem!important}
+
+/* ── DEJAR RESEÑA ── */
+.steps-grid{display:grid;gap:1rem;margin-top:2rem}
+@media(min-width:600px){.steps-grid{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--card);border:1px solid var(--cb);border-radius:14px;padding:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.step-n{font-size:1.6rem;font-weight:700;font-family:var(--fd);color:var(--a1)}
+.step-title{font-size:.9rem;font-weight:600}
+.step-desc{font-size:.82rem;color:var(--fg2);line-height:1.6}
+
+/* ── CTA FINAL ── */
+.cta-final{padding-block:4rem;border-top:1px solid var(--div);text-align:center}
+.cta-final .sh{margin-bottom:1rem}
+.cta-final p{color:var(--fg2);font-size:.96rem;max-width:500px;margin:0 auto 2rem}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--div);padding:2rem 0;background:var(--bg)}
+.footer-inner{max-width:1100px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.footer-logo{font-family:var(--fd);font-size:1rem;font-weight:700;background:linear-gradient(135deg,var(--a1),var(--a2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.footer-links{display:flex;flex-wrap:wrap;gap:1rem}
+.footer-links a{color:var(--fg3);text-decoration:none;font-size:.82rem;transition:color .15s}
+.footer-links a:hover{color:var(--fg2)}
+.footer-copy{font-size:.78rem;color:var(--fg3);width:100%}
+
+/* ── CHATBOT ── */
+#chat-bubble{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px)+20px);right:20px;z-index:200}
+.chat-toggle{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a2));border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(212,168,67,.4);transition:transform .2s}
+.chat-toggle:hover{transform:scale(1.08)}
+.chat-box{position:absolute;bottom:64px;right:0;width:min(340px,calc(100vw - 32px));background:var(--bg2);border:1px solid var(--cb);border-radius:16px;box-shadow:0 16px 48px rgba(0,0,0,.5);overflow:hidden;display:none;flex-direction:column}
+.chat-box.open{display:flex}
+.chat-head{background:linear-gradient(135deg,var(--a1),var(--a2));padding:.9rem 1.1rem;display:flex;justify-content:space-between;align-items:center}
+.chat-head span{font-weight:600;font-size:.9rem;color:#fff}
+.chat-head button{background:none;border:none;color:#fff;cursor:pointer;font-size:1rem;line-height:1;padding:.2rem}
+.chat-msgs{padding:1rem;display:flex;flex-direction:column;gap:.6rem;max-height:320px;overflow-y:auto;scroll-behavior:smooth}
+.msg{max-width:85%;font-size:.84rem;line-height:1.6;padding:.6rem .85rem;border-radius:12px;white-space:pre-line}
+.msg.bot{background:var(--card);border:1px solid var(--cb);color:var(--fg);align-self:flex-start;border-radius:12px 12px 12px 4px}
+.msg.usr{background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;align-self:flex-end;border-radius:12px 12px 4px 12px}
+.chat-opts{padding:.6rem 1rem .9rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.copt{background:var(--card);border:1px solid var(--cb);color:var(--fg2);font-size:.78rem;padding:.4rem .75rem;border-radius:8px;cursor:pointer;transition:all .15s;text-align:left}
+.copt:hover{background:rgba(212,168,67,.12);border-color:rgba(212,168,67,.4);color:var(--fg)}
+
+/* ── LIGHTBOX ── */
+#lightbox-anto{display:none;position:fixed;inset:0;z-index:999;background:rgba(0,0,0,.9);align-items:center;justify-content:center}
+#lightbox-anto img{max-width:min(400px,90vw);max-height:90vh;border-radius:20px;border:2px solid rgba(212,168,67,.5);box-shadow:0 24px 80px rgba(0,0,0,.8);object-fit:cover}
+#lightbox-anto button{position:absolute;top:20px;right:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;width:36px;height:36px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Anto Digital</a>
+    <div class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#resenas">Reseñas</a>
+    </div>
+    <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios" class="nav-cta" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Hablemos
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="chip"><span class="dot"></span>Disponible para nuevos clientes</div>
+      <h1>Tu presencia digital completa.<br><span class="grad">Clientes reales,</span><br>resultados medibles.</h1>
+      <p class="hero-p">Diseño tu sitio web, configuro tus redes y gestiono tu publicidad en Meta — para que tu negocio crezca mientras vos te enfocás en lo tuyo. Trabajo 100% online para toda Argentina.</p>
+      <div class="hero-actions">
+        <a href="#servicios" class="btn btn-glow">Ver servicios</a>
+        <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios" class="btn btn-glass" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Entrega en 7 días hábiles</div>
+        <div class="hstat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>100% online · toda Argentina</div>
+        <div class="hstat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Resultados medibles con Pixel</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-video-wrap">
+        <video src="hero.mp4" autoplay muted loop playsinline></video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="sec" id="servicios">
+  <div class="wrap-wide">
+    <div class="ey">Servicios</div>
+    <h2 class="sh">Lo que podés contratar</h2>
+    <p class="sp">Cada negocio es diferente. Consulto el precio por WhatsApp y te armo una cotización a medida.</p>
+
+    <div class="svc-grid">
+
+      <!-- S1 -->
+      <div class="svc-card">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="svc-num">01</div>
+          <div class="svc-ico"><img src="svc-01.png" alt="Sitio web profesional"></div>
+        </div>
+        <div class="svc-name">Sitio web profesional</div>
+        <p class="svc-desc">Diseño a medida, se ve perfecto en celular y computadora. Con tu logo, fotos reales e info de tu negocio. Lista para compartir y atraer clientes.</p>
+        <div class="svc-items">
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Diseño a medida con tus imágenes</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>URL propia para compartir en redes</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>5 estrategias de visibilidad gratuita</div>
+          <div class="si warn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Sin publicidad paga</div>
+        </div>
+        <div class="svc-actions">
+          <a href="sitio-web.html" class="btn-ver">Ver todo lo que incluye →</a>
+          <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20el%20precio%20del%20Sitio%20web%20profesional" class="btn-consultar" target="_blank" rel="noopener">💬 Consultar precio</a>
+        </div>
+      </div>
+
+      <!-- S2 -->
+      <div class="svc-card">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="svc-num">02</div>
+          <div class="svc-ico"><img src="svc-02.png" alt="Puesta en marcha digital"></div>
+        </div>
+        <div class="svc-name">Puesta en marcha digital</div>
+        <p class="svc-desc">Todo lo necesario para existir en internet y en Meta. Una sola vez y queda listo para siempre. Vos gestionás tus propias campañas.</p>
+        <div class="svc-items">
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Fanpage + Instagram del negocio</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Sitio web + MercadoPago</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Pixel de Meta instalado</div>
+          <div class="si warn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Vos gestionás tus propias campañas</div>
+        </div>
+        <div class="svc-actions">
+          <a href="puesta-en-marcha.html" class="btn-ver">Ver todo lo que incluye →</a>
+          <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20el%20precio%20de%20la%20Puesta%20en%20marcha%20digital" class="btn-consultar" target="_blank" rel="noopener">💬 Consultar precio</a>
+        </div>
+      </div>
+
+      <!-- S3 -->
+      <div class="svc-card">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="svc-num">03</div>
+          <div class="svc-ico"><img src="svc-03.png" alt="Gestión de publicidad en Meta"></div>
+        </div>
+        <div class="svc-name">Gestión de publicidad en Meta</div>
+        <p class="svc-desc">Incluye todo del servicio 02 más la gestión completa de tus campañas en Facebook e Instagram. Yo me encargo de todo, vos solo ves los resultados.</p>
+        <div class="svc-items">
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Todo lo del servicio 02</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Creación y gestión de campañas</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Optimización continua + reporte mensual</div>
+        </div>
+        <div class="svc-actions">
+          <a href="gestion-publicidad.html" class="btn-ver">Ver todo lo que incluye →</a>
+          <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20el%20precio%20de%20Gesti%C3%B3n%20de%20publicidad%20en%20Meta" class="btn-consultar" target="_blank" rel="noopener">💬 Consultar precio</a>
+        </div>
+      </div>
+
+      <!-- S4 -->
+      <div class="svc-card feat">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="svc-num">04</div>
+          <div class="svc-ico"><img src="svc-03.png" alt="Pack Completo"></div>
+        </div>
+        <div class="pill" style="width:fit-content">★ Más completo</div>
+        <div class="svc-name">Pack Completo</div>
+        <p class="svc-desc">Incluye todo el servicio 03 más un sistema de automatizaciones que trabaja por vos solo las 24hs: respuestas automáticas en WhatsApp e Instagram, emails automáticos y notificaciones de nuevos leads.</p>
+        <div class="svc-items">
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Todo lo del servicio 03</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Automatizaciones 24/7 activas</div>
+          <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Prioridad de atención y soporte</div>
+        </div>
+        <div class="svc-actions">
+          <a href="pack-completo.html" class="btn-ver">Ver todo lo que incluye →</a>
+          <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20el%20precio%20del%20Pack%20Completo" class="btn-consultar" target="_blank" rel="noopener">💬 Consultar precio</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ ANTO DIGITAL -->
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="ey">Por qué elegirme</div>
+    <h2 class="sh">No solo hago la página.<br><span class="grad">Me interesa que tu negocio crezca.</span></h2>
+    <div class="dif-grid">
+      <div class="dif-card">
+        <div class="dif-icon">📊</div>
+        <div class="dif-title">Resultados medibles</div>
+        <div class="dif-desc">Instalo el Pixel de Meta en tu página para trackear conversiones reales — no palabras, datos. Sabés exactamente cuántos leads llegaron y de dónde.</div>
+      </div>
+      <div class="dif-card">
+        <div class="dif-icon">🎯</div>
+        <div class="dif-title">Atención personalizada</div>
+        <div class="dif-desc">Trabajo con un número limitado de clientes para poder dedicarme a cada uno. Siempre buscando tips y soluciones específicas para tu negocio, no una fórmula genérica.</div>
+      </div>
+      <div class="dif-card">
+        <div class="dif-icon">⚙️</div>
+        <div class="dif-title">Sistema que trabaja solo</div>
+        <div class="dif-desc">Con el Pack Completo configuro automatizaciones que siguen trabajando aunque vos estés ocupado. Tu negocio responde leads a las 2am sin que hagas nada.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="sec" id="portfolio">
+  <div class="wrap">
+    <div class="ey">Portfolio</div>
+    <h2 class="sh">Trabajos realizados</h2>
+    <p class="sp">Cada proyecto es una solución a medida para un negocio real.</p>
+    <div class="port-placeholder">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+      <p>Los primeros proyectos estarán acá muy pronto.<br>¿Querés ser parte del portfolio?</p>
+      <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios" class="btn-wa" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Consultar por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- RESEÑAS -->
+<section class="sec-alt" id="resenas">
+  <div class="wrap">
+    <div class="ey">Reseñas</div>
+    <h2 class="sh">Lo que dicen mis clientes</h2>
+    <p class="sp">Opiniones reales de personas con las que trabajé.</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Nunca había tenido página, siempre dependí del boca a boca. Ahora la gente me encuentra, ve mis trabajos y me contacta directo. Me ayudó con todo sin que yo tuviera que entender nada técnico."</p>
+        <div class="review-author">
+          <div class="review-avatar">TZ</div>
+          <div>
+            <div class="review-name">Tomás Z.</div>
+            <div class="review-role">Artista · <a href="https://www.instagram.com/_art_z" target="_blank" rel="noopener" style="color:var(--a1);text-decoration:none;">@_art_z</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Tenía el contenido pero no sabía cómo monetizarlo. Me hizo la página de ventas y quedó exactamente como lo imaginaba. Ahora tengo una presencia profesional que me da credibilidad."</p>
+        <div class="review-author">
+          <div class="review-avatar">JC</div>
+          <div>
+            <div class="review-name">Juan C.</div>
+            <div class="review-role">Mecánico del automotor · <a href="https://www.instagram.com/juan.cruz.1310" target="_blank" rel="noopener" style="color:var(--a1);text-decoration:none;">@juan.cruz.1310</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Profesional, rápida y muy atenta. Entendió exactamente lo que necesitaba y lo ejecutó perfecto. Super recomendable para cualquiera que quiera tener presencia digital real."</p>
+        <div class="review-author">
+          <div class="review-avatar">HE</div>
+          <div>
+            <div class="review-name">El Hombre que Eligen</div>
+            <div class="review-role">Crecimiento personal · <a href="https://www.instagram.com/elhombrequeeligenok" target="_blank" rel="noopener" style="color:var(--a1);text-decoration:none;">@elhombrequeeligenok</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEJAR RESEÑA -->
+<section class="sec">
+  <div class="wrap">
+    <div class="ey">Tu opinión importa</div>
+    <h2 class="sh">Dejá tu reseña y <span class="grad">recibí tu regalo</span></h2>
+    <p class="sp" style="margin-bottom:2rem">Si ya trabajamos juntos, te regalo una de mis guías de sanación emocional por dejar tu opinión. Son 3 pasos simples.</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-n">01</div>
+        <div class="step-title">Escribí tu opinión</div>
+        <div class="step-desc">Contá brevemente tu experiencia — qué necesitabas y cómo resultó el trabajo.</div>
+      </div>
+      <div class="step">
+        <div class="step-n">02</div>
+        <div class="step-title">Mandámela por WhatsApp</div>
+        <div class="step-desc">Enviame el texto junto con tu nombre o el que querés que aparezca en la página.</div>
+      </div>
+      <div class="step">
+        <div class="step-n">03</div>
+        <div class="step-title">Recibí tu guía gratis</div>
+        <div class="step-desc">Te mando tu guía de sanación emocional apenas publique tu reseña. ¡Listo!</div>
+      </div>
+    </div>
+    <div style="margin-top:2rem">
+      <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20dejar%20mi%20rese%C3%B1a%20y%20recibir%20mi%20regalo" class="btn-wa" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Dejar mi reseña y recibir mi regalo
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section class="sec-alt" id="sobre-mi">
+  <div class="wrap">
+    <div class="ey">Quién soy</div>
+    <h2 class="sh">Hola, soy <span class="grad">Anto</span></h2>
+    <div class="sobre-grid">
+      <img src="foto-anto.png" alt="Antonela" class="sobre-foto" onclick="document.getElementById('lightbox-anto').style.display='flex'">
+      <div class="sobre-text">
+        <p>Soy la creadora de <a href="https://www.instagram.com/anto.digital.09" target="_blank" rel="noopener" style="color:var(--a1);font-weight:700;text-decoration:none;">anto.digital</a>, donde vendo productos digitales diseñados para acompañarte en distintas etapas de tu vida. Con el tiempo, empecé a ayudar a otros emprendedores a tener su propio espacio en internet — y así nació este servicio.</p>
+        <p>Hoy ayudo a profesionales y negocios a tener una presencia digital real: una página que convierte visitas en clientes, con pasarelas de pago automatizadas y publicidad que llega a las personas correctas.</p>
+        <p>Trabajo 100% online para toda Argentina. Lo que hago para mis clientes es lo mismo que ya apliqué en mis propios proyectos.</p>
+        <p class="sobre-quote">"Si tu negocio existe, merece estar en internet de manera profesional. Yo te acompaño en ese proceso, paso a paso, sin complicaciones técnicas."</p>
+        <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios" class="btn-wa" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Hablemos por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="wrap" style="text-align:center">
+    <div class="ey" style="justify-content:center">Empezá hoy</div>
+    <h2 class="sh">¿Tu negocio no está en internet<br>todavía?</h2>
+    <p style="color:var(--fg2);font-size:.96rem;max-width:500px;margin:0 auto 2rem">Cada día sin presencia digital es un cliente que no te encontró. Escribime y en menos de 24hs te cuento cómo podemos arrancar.</p>
+    <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios%20digitales" class="btn-wa" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Escribime por WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">Anto Digital</span>
+    <div class="footer-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="https://www.instagram.com/anto.digital.09" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/5492281321111" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="footer-copy">© 2026 Anto Digital · Presencia digital para emprendedores y empresas de toda Argentina</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX FOTO -->
+<div id="lightbox-anto" onclick="this.style.display='none'">
+  <img src="foto-anto.png" alt="Antonela" onclick="event.stopPropagation()">
+  <button onclick="document.getElementById('lightbox-anto').style.display='none'">✕</button>
+</div>
+
+<!-- CHATBOT -->
+<div id="chat-bubble">
+  <div class="chat-box" id="chatBox">
+    <div class="chat-head">
+      <span>💬 Anto Digital</span>
+      <button onclick="document.getElementById('chatBox').classList.remove('open')">✕</button>
+    </div>
+    <div class="chat-msgs" id="chatMsgs"></div>
+    <div class="chat-opts" id="chatOpts"></div>
+  </div>
+  <button class="chat-toggle" onclick="toggleChat()" aria-label="Abrir chat">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+  </button>
+</div>
+
+<script>
+const WA = 'https://wa.me/5492281321111?text=';
+const tree = {
+  start: {
+    bot: '¡Hola! 👋 Soy el asistente de Anto Digital. ¿En qué puedo ayudarte?',
+    opts: [
+      { text: '📋 Ver los servicios', next: 'servicios_menu' },
+      { text: '💰 Consultar precios', next: 'precios' },
+      { text: '⏱ Tiempos de entrega', next: 'tiempos' },
+      { text: '📞 Hablar con Antonela', next: 'wa' },
+    ]
+  },
+  servicios_menu: {
+    bot: '¿Sobre qué servicio querés saber más?',
+    opts: [
+      { text: '01 · Sitio web profesional', next: 'svc1' },
+      { text: '02 · Puesta en marcha digital', next: 'svc2' },
+      { text: '03 · Gestión de publicidad en Meta', next: 'svc3' },
+      { text: '04 · Pack Completo', next: 'svc4' },
+      { text: '← Volver', next: 'start' },
+    ]
+  },
+  svc1: {
+    bot: '🌐 Sitio web profesional\n\n✅ Diseño a medida con tus imágenes\n✅ URL propia para compartir\n✅ Se ve perfecto en celular y PC\n✅ 5 estrategias de visibilidad gratuita\n⚠️ Sin publicidad paga',
+    opts: [
+      { text: '💬 Consultar precio', next: 'wa_svc1' },
+      { text: '← Ver todos los servicios', next: 'servicios_menu' },
+    ]
+  },
+  svc2: {
+    bot: '🚀 Puesta en marcha digital\n\n✅ Fanpage + Instagram del negocio\n✅ Sitio web + MercadoPago\n✅ Pixel de Meta instalado\n⚠️ Vos gestionás tus propias campañas',
+    opts: [
+      { text: '💬 Consultar precio', next: 'wa_svc2' },
+      { text: '← Ver todos los servicios', next: 'servicios_menu' },
+    ]
+  },
+  svc3: {
+    bot: '📢 Gestión de publicidad en Meta\n\n✅ Todo lo del servicio 02\n✅ Creación y gestión de campañas\n✅ Monitoreo y optimización continua\n✅ Reporte mensual de resultados\n✅ Compromiso mínimo 3 meses',
+    opts: [
+      { text: '💬 Consultar precio', next: 'wa_svc3' },
+      { text: '← Ver todos los servicios', next: 'servicios_menu' },
+    ]
+  },
+  svc4: {
+    bot: '⭐ Pack Completo\n\n✅ Todo lo del servicio 03\n✅ Respuestas automáticas en WhatsApp e Instagram\n✅ Emails automáticos para nuevos leads\n✅ Automatizaciones activas 24/7\n✅ Prioridad de atención',
+    opts: [
+      { text: '💬 Consultar precio', next: 'wa_svc4' },
+      { text: '← Ver todos los servicios', next: 'servicios_menu' },
+    ]
+  },
+  precios: {
+    bot: 'Los precios se cotizan a medida según cada proyecto. Escribime por WhatsApp y te respondo en menos de 24hs con una cotización personalizada 👇',
+    opts: [
+      { text: '💬 Consultar precio por WhatsApp', next: 'wa' },
+      { text: '← Volver', next: 'start' },
+    ]
+  },
+  tiempos: {
+    bot: '⏱ Tiempos de entrega\n\nEl plazo máximo es de 7 días hábiles para cualquier servicio.\n\n📌 El plazo empieza a correr cuando recibo el pago y todo el material del cliente (fotos, textos, logo, etc.).',
+    opts: [
+      { text: '← Volver', next: 'start' },
+      { text: '💬 Hablar con Antonela', next: 'wa' },
+    ]
+  },
+  wa: { bot: null, wa: WA + 'Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios%20digitales' },
+  wa_svc1: { bot: null, wa: WA + 'Hola!%20Quiero%20consultar%20el%20precio%20del%20Sitio%20web%20profesional' },
+  wa_svc2: { bot: null, wa: WA + 'Hola!%20Quiero%20consultar%20el%20precio%20de%20la%20Puesta%20en%20marcha%20digital' },
+  wa_svc3: { bot: null, wa: WA + 'Hola!%20Quiero%20consultar%20el%20precio%20de%20Gesti%C3%B3n%20de%20publicidad%20en%20Meta' },
+  wa_svc4: { bot: null, wa: WA + 'Hola!%20Quiero%20consultar%20el%20precio%20del%20Pack%20Completo' },
+};
+
+function addMsg(text, role) {
+  const m = document.createElement('div');
+  m.className = 'msg ' + role;
+  m.textContent = text;
+  document.getElementById('chatMsgs').appendChild(m);
+  document.getElementById('chatMsgs').scrollTop = 9999;
+}
+
+function showNode(key) {
+  const node = tree[key];
+  if (!node) return;
+  if (node.wa) { window.open(node.wa, '_blank'); return; }
+  if (node.bot) addMsg(node.bot, 'bot');
+  const opts = document.getElementById('chatOpts');
+  opts.innerHTML = '';
+  (node.opts || []).forEach(o => {
+    const b = document.createElement('button');
+    b.className = 'copt';
+    b.textContent = o.text;
+    b.onclick = () => { addMsg(o.text, 'usr'); setTimeout(() => showNode(o.next), 300); };
+    opts.appendChild(b);
+  });
+}
+
+let chatOpened = false;
+function toggleChat() {
+  const box = document.getElementById('chatBox');
+  box.classList.toggle('open');
+  if (!chatOpened && box.classList.contains('open')) {
+    chatOpened = true;
+    setTimeout(() => showNode('start'), 200);
+  }
+}
+</script>
+
+</body>
+</html>

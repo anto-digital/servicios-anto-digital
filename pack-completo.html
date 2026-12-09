@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pack Completo — Anto Digital</title>
+<meta name="description" content="Sitio web + redes + publicidad en Meta gestionada + automatizaciones 24/7. Tu sistema de captación de clientes que trabaja solo mientras vos te enfocás en tu negocio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0E0C09;--bg2:#150F08;--card:rgba(255,240,210,.03);--cb:rgba(196,144,58,.12);--fg:#F0E8D5;--fg2:#9A8B70;--fg3:#5C5040;--a1:#D4A843;--a2:#C17642;--a3:#7BAE82;--grn:#5A9960;--warn:#D4813A;--div:rgba(212,168,67,.08);--fb:'Inter',system-ui,sans-serif;--fd:'Playfair Display',Georgia,serif;color-scheme:dark}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#FBF8F3;--bg2:#F4EDE2;--card:rgba(255,250,242,.95);--cb:rgba(160,110,30,.15);--fg:#1A1208;--fg2:#5C4A30;--fg3:#9A8470;--a1:#8B5E18;--a2:#8B4F28;--a3:#3A6B42;--grn:#2D6B30;--warn:#B86020;--div:rgba(139,94,24,.12);color-scheme:light}}
+:root[data-theme="light"]{--bg:#FBF8F3;--bg2:#F4EDE2;--card:rgba(255,250,242,.95);--cb:rgba(160,110,30,.15);--fg:#1A1208;--fg2:#5C4A30;--fg3:#9A8470;--a1:#8B5E18;--a2:#8B4F28;--a3:#3A6B42;--grn:#2D6B30;--warn:#B86020;--div:rgba(139,94,24,.12);color-scheme:light}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--fb);background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;z-index:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:.022;pointer-events:none}
+img{max-width:100%}
+nav{position:sticky;top:0;z-index:100;background:rgba(14,12,9,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--div)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;height:60px;gap:1rem}
+.nav-logo{font-family:var(--fd);font-size:1.2rem;font-weight:700;text-decoration:none;background:linear-gradient(135deg,var(--a1),var(--a2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-links{display:none;gap:1.75rem}
+.nav-links a{color:var(--fg2);text-decoration:none;font-size:.88rem;font-weight:500;transition:color .15s}
+.nav-links a:hover{color:var(--fg)}
+@media(min-width:640px){.nav-links{display:flex}}
+.nav-cta{display:inline-flex;align-items:center;gap:.4rem;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;font-size:.82rem;font-weight:600;padding:.45rem 1rem;border-radius:8px;text-decoration:none;white-space:nowrap}
+.wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.sec{padding-block:3.5rem;border-top:1px solid var(--div)}
+.sec-alt{padding-block:3.5rem;border-top:1px solid var(--div);background:linear-gradient(160deg,rgba(79,126,255,.04) 0%,rgba(139,92,246,.04) 50%,rgba(6,182,212,.03) 100%),var(--bg2)}
+.ey{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.6rem}
+.ey::before{content:'';width:16px;height:2px;background:linear-gradient(90deg,var(--a1),var(--a2));border-radius:2px}
+.sh{font-family:var(--fd);font-size:clamp(1.75rem,3.5vw,2.3rem);font-weight:600;line-height:1.2;letter-spacing:-.01em;text-wrap:balance;margin-bottom:.7rem}
+.sp{font-size:1rem;color:var(--fg2);line-height:1.8;max-width:520px}
+.grad{background:linear-gradient(135deg,var(--a1) 0%,var(--a2) 50%,var(--a3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.btn-wa{display:inline-flex;align-items:center;gap:.5rem;background:#25D366;color:#fff;font-size:.9rem;font-weight:600;padding:.75rem 1.5rem;border-radius:10px;text-decoration:none;transition:all .18s}
+.btn-wa:hover{background:#1db954;transform:translateY(-1px);box-shadow:0 6px 20px rgba(37,211,102,.35)}
+.btn-glass{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.05);color:var(--fg2);font-size:.9rem;font-weight:500;padding:.75rem 1.5rem;border-radius:10px;text-decoration:none;border:1px solid var(--cb);transition:all .18s}
+.btn-glass:hover{background:rgba(255,255,255,.09);color:var(--fg)}
+.svc-hero{position:relative;overflow:hidden;padding:calc(env(safe-area-inset-top,0px)+4rem) 0 4rem;background:var(--bg)}
+.svc-hero-orb{position:absolute;border-radius:50%;filter:blur(120px);pointer-events:none;opacity:.4}
+.orb1{width:600px;height:600px;background:radial-gradient(circle,#D4A84345,transparent 70%);top:-200px;right:-100px}
+.orb2{width:400px;height:400px;background:radial-gradient(circle,#C1764235,transparent 70%);bottom:-100px;left:-80px}
+.svc-hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(196,144,58,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(196,144,58,.05) 1px,transparent 1px);background-size:50px 50px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 100%)}
+.svc-hero-inner{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px));display:grid;gap:2.5rem;align-items:center}
+@media(min-width:800px){.svc-hero-inner{grid-template-columns:1.2fr 1fr}}
+.svc-num-badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--a1);border:1px solid rgba(212,168,67,.4);background:rgba(212,168,67,.1);padding:.3rem .8rem;border-radius:100px;width:fit-content;margin-bottom:1rem}
+.svc-hero h1{font-family:var(--fd);font-size:clamp(2rem,5vw,3.4rem);font-weight:700;line-height:1.1;letter-spacing:-.01em;margin-bottom:1.25rem}
+.svc-hero-p{font-size:1.05rem;color:var(--fg2);line-height:1.8;margin-bottom:2rem}
+.svc-hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.svc-hero-visual{background:linear-gradient(145deg,rgba(212,168,67,.08),rgba(193,118,66,.05));border:1px solid rgba(212,168,67,.35);border-radius:20px;padding:2rem;display:flex;flex-direction:column;gap:1rem}
+.visual-tag{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--a1)}
+.visual-price-row{display:flex;align-items:baseline;gap:.4rem}
+.visual-pago{font-size:.78rem;color:var(--fg3);min-width:85px}
+.visual-currency{font-size:.85rem;color:var(--fg2)}
+.visual-amount{font-family:var(--fd);font-size:1.9rem;font-weight:700;color:var(--fg)}
+.visual-note{font-size:.75rem;color:var(--fg3)}
+.visual-divider{height:1px;background:var(--div)}
+.visual-item{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--fg2)}
+.visual-item svg{color:var(--grn);flex-shrink:0}
+.includes-grid{display:grid;gap:1rem;margin-top:2.25rem}
+@media(min-width:600px){.includes-grid{grid-template-columns:1fr 1fr}}
+.inc-item{background:var(--card);border:1px solid var(--cb);border-radius:14px;padding:1.3rem;display:flex;gap:1rem;align-items:flex-start}
+.inc-item.highlight{background:linear-gradient(135deg,rgba(212,168,67,.06),rgba(193,118,66,.04));border-color:rgba(212,168,67,.3)}
+.inc-icon{font-size:1.4rem;flex-shrink:0;margin-top:.1rem}
+.inc-title{font-weight:600;font-size:.93rem;margin-bottom:.3rem}
+.inc-desc{font-size:.83rem;color:var(--fg2);line-height:1.6}
+.process-steps{display:grid;gap:0;margin-top:2.25rem}
+@media(min-width:700px){.process-steps{grid-template-columns:repeat(4,1fr)}}
+.p-step{padding:1.5rem;position:relative}
+.p-step::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--a1),var(--a2));opacity:.3;border-radius:2px}
+.p-step.active::before{opacity:1}
+.p-num{font-family:var(--fd);font-size:2rem;font-weight:700;color:var(--a1);opacity:.4;margin-bottom:.5rem}
+.p-title{font-weight:600;font-size:.93rem;margin-bottom:.4rem}
+.p-desc{font-size:.82rem;color:var(--fg2);line-height:1.6}
+.faq-list{display:grid;gap:.6rem;margin-top:2rem}
+.faq-item{background:var(--card);border:1px solid var(--cb);border-radius:12px;overflow:hidden}
+.faq-q{padding:1rem 1.2rem;font-size:.92rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;user-select:none}
+.faq-q svg{flex-shrink:0;transition:transform .2s;color:var(--a1)}
+.faq-item.open .faq-q svg{transform:rotate(45deg)}
+.faq-a{display:none;padding:.1rem 1.2rem 1rem;font-size:.86rem;color:var(--fg2);line-height:1.75}
+.faq-item.open .faq-a{display:block}
+.not-list{display:grid;gap:.5rem;margin-top:1.5rem}
+.not-item{display:flex;align-items:flex-start;gap:.6rem;font-size:.88rem;color:var(--fg2);padding:.7rem 1rem;background:rgba(212,129,58,.06);border:1px solid rgba(212,129,58,.15);border-radius:10px}
+.not-item svg{color:var(--warn);flex-shrink:0;margin-top:1px}
+.other-grid{display:grid;gap:1rem;margin-top:2rem}
+@media(min-width:600px){.other-grid{grid-template-columns:1fr 1fr 1fr}}
+.other-card{background:var(--card);border:1px solid var(--cb);border-radius:14px;padding:1.3rem;text-decoration:none;color:var(--fg);transition:border-color .2s,transform .2s;display:flex;flex-direction:column;gap:.5rem}
+.other-card:hover{border-color:rgba(212,168,67,.4);transform:translateY(-2px)}
+.other-num{font-size:.7rem;font-weight:700;letter-spacing:.15em;color:var(--fg3)}
+.other-name{font-family:var(--fd);font-size:.95rem;font-weight:600}
+.other-arrow{font-size:.8rem;color:var(--a1);margin-top:auto}
+footer{border-top:1px solid var(--div);padding:2rem 0;background:var(--bg)}
+.footer-inner{max-width:1100px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.footer-logo{font-family:var(--fd);font-size:1rem;font-weight:700;background:linear-gradient(135deg,var(--a1),var(--a2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-decoration:none}
+.footer-links{display:flex;flex-wrap:wrap;gap:1rem}
+.footer-links a{color:var(--fg3);text-decoration:none;font-size:.82rem;transition:color .15s}
+.footer-links a:hover{color:var(--fg2)}
+.footer-copy{font-size:.78rem;color:var(--fg3);width:100%}
+.compromiso{background:linear-gradient(135deg,rgba(212,168,67,.1),rgba(193,118,66,.08));border:1px solid rgba(212,168,67,.3);border-radius:16px;padding:1.5rem;display:flex;gap:1rem;align-items:flex-start;margin-top:2rem}
+.compromiso-icon{font-size:1.5rem;flex-shrink:0}
+.compromiso-title{font-weight:600;font-size:.95rem;margin-bottom:.4rem}
+.compromiso-desc{font-size:.85rem;color:var(--fg2);line-height:1.65}
+/* automatizaciones highlight */
+.auto-banner{background:linear-gradient(135deg,rgba(212,168,67,.12),rgba(193,118,66,.08));border:1px solid rgba(212,168,67,.35);border-radius:20px;padding:2rem;margin-top:2rem;display:grid;gap:1rem}
+@media(min-width:640px){.auto-banner{grid-template-columns:1fr 1fr 1fr}}
+.auto-item{display:flex;flex-direction:column;gap:.5rem}
+.auto-icon{font-size:1.6rem}
+.auto-title{font-weight:600;font-size:.9rem}
+.auto-desc{font-size:.82rem;color:var(--fg2);line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Anto Digital</a>
+    <div class="nav-links">
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#portfolio">Portfolio</a>
+      <a href="index.html#sobre-mi">Sobre mí</a>
+    </div>
+    <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20el%20precio%20del%20Pack%20Completo" class="nav-cta" target="_blank" rel="noopener">💬 Consultar precio</a>
+  </div>
+</nav>
+
+<section class="svc-hero">
+  <div class="svc-hero-grid"></div>
+  <div class="svc-hero-orb orb1"></div>
+  <div class="svc-hero-orb orb2"></div>
+  <div class="svc-hero-inner">
+    <div>
+      <div class="svc-num-badge">★ Servicio 04 · Más completo</div>
+      <h1>Pack Completo —<br><span class="grad">todo en uno</span></h1>
+      <p class="svc-hero-p">Con el Servicio 03 te traigo gente hasta la puerta. Con el Pack Completo, además de traerte clientes, dejo configurado un sistema que responde leads y hace seguimiento automático las 24hs — sin que vos hagas nada.</p>
+      <div class="svc-hero-actions">
+        <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20el%20precio%20del%20Pack%20Completo" class="btn-wa" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Consultar precio
+        </a>
+        <a href="index.html#servicios" class="btn-glass">← Ver todos los servicios</a>
+      </div>
+    </div>
+    <div class="svc-hero-visual">
+      <div class="visual-tag">★ El servicio más completo</div>
+      <div class="visual-price-row">
+        <span class="visual-pago">Pago inicial</span>
+        <span class="visual-currency">USD</span>
+        <span class="visual-amount">600</span>
+      </div>
+      <div class="visual-price-row">
+        <span class="visual-pago">Mensualidad</span>
+        <span class="visual-currency">USD</span>
+        <span class="visual-amount">500</span>
+        <span class="visual-note">/mes</span>
+      </div>
+      <div class="visual-divider"></div>
+      <div class="visual-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Todo el Servicio 03 incluido</div>
+      <div class="visual-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Automatizaciones activas 24/7</div>
+      <div class="visual-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>WhatsApp + Instagram automáticos</div>
+      <div class="visual-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Emails automáticos para nuevos leads</div>
+      <div class="visual-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Prioridad de atención</div>
+      <div class="visual-divider"></div>
+      <div style="font-size:.78rem;color:var(--fg3);line-height:1.6">El presupuesto de publicidad va por tu cuenta, directo a Meta.</div>
+    </div>
+  </div>
+</section>
+
+<!-- LAS AUTOMATIZACIONES -->
+<section class="sec">
+  <div class="wrap">
+    <div class="ey">El diferencial del Pack Completo</div>
+    <h2 class="sh">Tu negocio responde leads<br><span class="grad">a las 2am sin que hagas nada</span></h2>
+    <p class="sp">Las automatizaciones se configuran una sola vez y quedan funcionando solas. No dependen de que estés conectado.</p>
+    <div class="auto-banner">
+      <div class="auto-item">
+        <div class="auto-icon">💬</div>
+        <div class="auto-title">WhatsApp automático</div>
+        <div class="auto-desc">Cuando alguien te escribe, recibe una respuesta inmediata con tu información y un mensaje de bienvenida. Ningún lead queda sin respuesta.</div>
+      </div>
+      <div class="auto-item">
+        <div class="auto-icon">📧</div>
+        <div class="auto-title">Emails automáticos</div>
+        <div class="auto-desc">Cada nuevo contacto recibe una secuencia de emails de bienvenida que presenta tu negocio y mantiene el interés caliente.</div>
+      </div>
+      <div class="auto-item">
+        <div class="auto-icon">🔔</div>
+        <div class="auto-title">Notificaciones de leads</div>
+        <div class="auto-desc">Recibís una notificación cada vez que alguien completa un formulario o contacta por primera vez — para que nadie se pierda.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="ey">Todo lo que incluye</div>
+    <h2 class="sh">Lo que recibís con el Pack Completo</h2>
+    <div class="includes-grid">
+      <div class="inc-item">
+        <div class="inc-icon">🚀</div>
+        <div>
+          <div class="inc-title">Todo el Servicio 03 incluido</div>
+          <div class="inc-desc">Fanpage, Instagram, sitio web, MercadoPago, Pixel, campañas en Meta gestionadas, optimización y reporte mensual.</div>
+        </div>
+      </div>
+      <div class="inc-item highlight">
+        <div class="inc-icon">💬</div>
+        <div>
+          <div class="inc-title">WhatsApp automático (ManyChat)</div>
+          <div class="inc-desc">Configurado para responder automáticamente cuando alguien escribe por primera vez. Funciona las 24hs, todos los días.</div>
+        </div>
+      </div>
+      <div class="inc-item highlight">
+        <div class="inc-icon">📧</div>
+        <div>
+          <div class="inc-title">Secuencia de emails automática (Brevo)</div>
+          <div class="inc-desc">Cada nuevo lead recibe una serie de emails automáticos presentando tu negocio, generando confianza y manteniendo el interés.</div>
+        </div>
+      </div>
+      <div class="inc-item highlight">
+        <div class="inc-icon">⚙️</div>
+        <div>
+          <div class="inc-title">Automatizaciones conectadas (Make)</div>
+          <div class="inc-desc">Todo conectado: cuando alguien llena un formulario → llega a Brevo → recibe email → llegás vos una notificación. Un solo flujo automático.</div>
+        </div>
+      </div>
+      <div class="inc-item">
+        <div class="inc-icon">📊</div>
+        <div>
+          <div class="inc-title">Reporte mensual ampliado</div>
+          <div class="inc-desc">Incluye resultados de campañas + métricas de automatizaciones: cuántos emails se abrieron, cuántos respondieron al WhatsApp automático.</div>
+        </div>
+      </div>
+      <div class="inc-item">
+        <div class="inc-icon">⭐</div>
+        <div>
+          <div class="inc-title">Prioridad de atención</div>
+          <div class="inc-desc">Los clientes del Pack Completo tienen prioridad en respuesta y atención frente a otros servicios.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="compromiso" style="margin-top:2rem">
+      <div class="compromiso-icon">📋</div>
+      <div>
+        <div class="compromiso-title">Compromiso mínimo de 3 meses</div>
+        <div class="compromiso-desc">Las automatizaciones se configuran una vez y quedan listas. Las campañas necesitan 2-4 semanas para que el algoritmo aprenda. Con 3 meses tenés tiempo real para ver el sistema funcionando completo. Después, renovación mes a mes con 15 días de aviso.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="ey">Para quién es</div>
+    <h2 class="sh">Este servicio es para vos si…</h2>
+    <div style="display:grid;gap:.7rem;margin-top:1.75rem">
+      <div style="display:flex;gap:.75rem;align-items:flex-start;font-size:.93rem;color:var(--fg2)"><span style="color:var(--grn);font-size:1.1rem;margin-top:.05rem">✓</span>Recibís consultas por WhatsApp y muchas veces no podés responder a tiempo — y los clientes se van a la competencia.</div>
+      <div style="display:flex;gap:.75rem;align-items:flex-start;font-size:.93rem;color:var(--fg2)"><span style="color:var(--grn);font-size:1.1rem;margin-top:.05rem">✓</span>Querés escalar sin contratar más personal — las automatizaciones hacen el trabajo de seguimiento mientras vos te enfocás en atender.</div>
+      <div style="display:flex;gap:.75rem;align-items:flex-start;font-size:.93rem;color:var(--fg2)"><span style="color:var(--grn);font-size:1.1rem;margin-top:.05rem">✓</span>Tenés un negocio que ya funciona y querés llevar la captación de clientes a otro nivel.</div>
+      <div style="display:flex;gap:.75rem;align-items:flex-start;font-size:.93rem;color:var(--fg2)"><span style="color:var(--grn);font-size:1.1rem;margin-top:.05rem">✓</span>Querés la solución más completa: página, redes, publicidad y automatizaciones — todo en un solo lugar.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="ey">El proceso</div>
+    <h2 class="sh">Cómo trabajamos juntos</h2>
+    <div class="process-steps">
+      <div class="p-step active">
+        <div class="p-num">01</div>
+        <div class="p-title">Entrevista inicial</div>
+        <div class="p-desc">Hablamos por WhatsApp: tu negocio, tu cliente ideal, cuánto querés invertir en publicidad y cómo querés que respondan las automatizaciones.</div>
+      </div>
+      <div class="p-step active">
+        <div class="p-num">02</div>
+        <div class="p-title">Configuro todo</div>
+        <div class="p-desc">Sitio web, Fanpage, Instagram, Pixel, campañas, WhatsApp automático, emails automáticos — todo en 7 días hábiles.</div>
+      </div>
+      <div class="p-step active">
+        <div class="p-num">03</div>
+        <div class="p-title">Gestión mensual</div>
+        <div class="p-desc">Campañas optimizadas, automatizaciones activas. Te aviso de cualquier novedad sin que tengas que preguntar.</div>
+      </div>
+      <div class="p-step">
+        <div class="p-num">04</div>
+        <div class="p-title">Reporte el 1ro de cada mes</div>
+        <div class="p-desc">Resultados de campañas + métricas de automatizaciones. Con recomendaciones concretas para el mes siguiente.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="ey">Aclaraciones</div>
+    <h2 class="sh">Qué no incluye este servicio</h2>
+    <div class="not-list">
+      <div class="not-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>No incluye el presupuesto de publicidad — lo ponés vos directo a Meta.</div>
+      <div class="not-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Las automatizaciones responden y hacen seguimiento, pero de vez en cuando vas a tener que intervenir vos para cerrar ventas o resolver casos específicos.</div>
+      <div class="not-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>No incluye cambios grandes en las automatizaciones después de configuradas (cambiar toda la secuencia, agregar sistemas nuevos). Los ajustes pequeños sí.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="ey">Preguntas frecuentes</div>
+    <h2 class="sh">Lo que más preguntan</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Cómo funciona el WhatsApp automático?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Uso ManyChat conectado a tu WhatsApp Business. Cuando alguien te escribe por primera vez, recibe un mensaje automático de bienvenida con la info de tu negocio. Podés seguir la conversación desde tu teléfono como siempre — la automatización solo hace el primer contacto.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Los emails automáticos reemplazan que yo responda?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">No reemplazan, complementan. Los emails automáticos (Brevo) presentan tu negocio, generan confianza y mantienen al lead interesado mientras vos podés responder. Son como un vendedor que trabaja de noche sin que vos estés.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Las automatizaciones requieren que yo haga algo?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Una vez configuradas, corren solas sin intervención. Las herramientas (ManyChat, Brevo, Make) tienen planes gratuitos que cubren la cantidad de mensajes y emails de un negocio que arranca. Si llegás a necesitar más capacidad, te aviso.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿Qué pasa si dejo de pagar?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Las automatizaciones y las campañas se desactivan. Tu página web y tus redes siguen siendo tuyas — las pagaste en el inicio. Solo se apaga lo que depende de mi gestión activa.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">¿El pago inicial se puede dividir?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Sí. El pago inicial del Pack Completo puede dividirse en hasta 3 partes. Consultame por WhatsApp y armamos el plan de pago.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="ey">Otros servicios</div>
+    <h2 class="sh">¿Querés arrancar con algo más simple?</h2>
+    <div class="other-grid">
+      <a href="sitio-web.html" class="other-card">
+        <div class="other-num">01</div>
+        <div class="other-name">Sitio web profesional</div>
+        <div style="font-size:.82rem;color:var(--fg2)">Solo la página</div>
+        <div class="other-arrow">Ver más →</div>
+      </a>
+      <a href="puesta-en-marcha.html" class="other-card">
+        <div class="other-num">02</div>
+        <div class="other-name">Puesta en marcha digital</div>
+        <div style="font-size:.82rem;color:var(--fg2)">Página + redes + Pixel</div>
+        <div class="other-arrow">Ver más →</div>
+      </a>
+      <a href="gestion-publicidad.html" class="other-card">
+        <div class="other-num">03</div>
+        <div class="other-name">Gestión de publicidad</div>
+        <div style="font-size:.82rem;color:var(--fg2)">Campañas gestionadas sin automatizaciones</div>
+        <div class="other-arrow">Ver más →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-block:3.5rem;border-top:1px solid var(--div);text-align:center">
+  <div class="wrap">
+    <div class="ey" style="justify-content:center">Empezá hoy</div>
+    <h2 class="sh" style="text-align:center;margin-bottom:1rem">¿Listo para tener un sistema<br><span class="grad">que trabaje por vos solo</span>?</h2>
+    <p style="color:var(--fg2);font-size:.95rem;max-width:480px;margin:0 auto 2rem;text-align:center">Escribime y te cuento todo lo que podemos armar para tu negocio.</p>
+    <div style="display:flex;justify-content:center">
+      <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20consultar%20el%20precio%20del%20Pack%20Completo" class="btn-wa" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Consultar precio por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <a href="index.html" class="footer-logo">Anto Digital</a>
+    <div class="footer-links">
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#portfolio">Portfolio</a>
+      <a href="index.html#resenas">Reseñas</a>
+      <a href="https://www.instagram.com/anto.digital.09" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/5492281321111" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="footer-copy">© 2026 Anto Digital · Presencia digital para emprendedores y empresas</p>
+  </div>
+</footer>
+<script>function toggleFaq(el){el.parentElement.classList.toggle('open')}</script>
+</body>
+</html>
