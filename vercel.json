@@ -1,3 +1,17 @@
 {
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "anto-digital-servicios.vercel.app" }],
+      "destination": "https://antodigital.net/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "www.antodigital.net" }],
+      "destination": "https://antodigital.net/:path",
+      "permanent": true
+    }
+  ],
   "rewrites": [{"source": "/", "destination": "/index.html"}]
 }
