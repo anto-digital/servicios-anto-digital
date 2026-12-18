@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /documentos/
+
+Sitemap: https://anto-digital-servicios.vercel.app/sitemap.xml
