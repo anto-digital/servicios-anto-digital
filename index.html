@@ -14,14 +14,14 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="Anto Digital">
 <meta property="og:title" content="Anto Digital — Presencia digital completa para tu negocio">
-<meta property="og:description" content="Diseñamos tu sitio web, configuramos tus redes y gestionamos tu publicidad en Meta. Resultados medibles para emprendedores y empresas de todo el mundo.">
+<meta property="og:description" content="Diseño tu sitio web, configuro tus redes y gestiono tu publicidad en Meta. Resultados medibles para emprendedores y empresas de todo el mundo.">
 <meta property="og:url" content="https://antodigital.net/">
 <meta property="og:image" content="https://antodigital.net/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://antodigital.net/og-image.jpg">
-<meta name="description" content="Diseñamos tu sitio web, configuramos tus redes y gestionamos tu publicidad en Meta. Resultados medibles para emprendedores y empresas de todo el mundo.">
+<meta name="description" content="Diseño tu sitio web, configuro tus redes y gestiono tu publicidad en Meta. Resultados medibles para emprendedores y empresas de todo el mundo.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap">
 <style>
 :root{--bg:#EEF4FF;--bg2:#E5EDFF;--card:rgba(196,221,255,.65);--cb:rgba(37,99,235,.15);--fg:#111;--fg2:#334155;--fg3:#64748b;--a1:#2563eb;--a2:#1a4abf;--a3:#3b7dd8;--grn:#25D366;--warn:#dc2626;--div:rgba(37,99,235,.1);--fb:'Poppins',system-ui,sans-serif;--fd:'Playfair Display',Georgia,serif;color-scheme:light}
@@ -78,7 +78,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(9,21,64,.95);backdrop-filt
 .hero-inner{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;align-items:center;gap:2.5rem;text-align:center}
 .hero-text{display:grid;gap:2rem;width:100%}
 .hero-text h1{}
-h1{font-family:var(--fd);font-size:clamp(2.8rem,6.5vw,5rem);font-weight:700;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;background:linear-gradient(180deg,#091540 0%,#1a4abf 60%,#3b7dd8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+h1{font-family:var(--fd);font-size:clamp(2.3rem,6.5vw,5rem);font-weight:700;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;background:linear-gradient(180deg,#091540 0%,#1a4abf 60%,#3b7dd8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .hero-p{font-size:1.2rem;color:#111;line-height:1.8;max-width:600px;margin:0 auto}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
 .hero-stats{display:flex;flex-wrap:wrap;gap:.6rem 2rem;padding-top:.75rem;border-top:1px solid var(--div);justify-content:center}
@@ -201,24 +201,8 @@ footer{border-top:1px solid var(--div);padding:2rem 0;background:var(--bg)}
 #lightbox-anto img{max-width:min(400px,90vw);max-height:90vh;border-radius:20px;border:2px solid rgba(37,99,235,.5);box-shadow:0 24px 80px rgba(0,0,0,.8);object-fit:cover}
 #lightbox-anto button{position:absolute;top:20px;right:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;width:36px;height:36px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
 </style>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1891306918855319');
-fbq('track', 'PageView');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a&&window.fbq){fbq('track','Contact');}});
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<script src="consent.js" defer></script>
+<link rel="canonical" href="https://antodigital.net/">
 </head>
 <body>
 
@@ -229,7 +213,7 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
     <div class="nav-links">
       <a href="#servicios">Servicios</a>
       <a href="#portfolio">Portfolio</a>
-      <a href="#sobre-mi">Quiénes somos</a>
+      <a href="#sobre-mi">Sobre mí</a>
       <a href="#resenas">Reseñas</a>
     </div>
     <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios" class="nav-cta" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="margin-right:.35rem;vertical-align:middle"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>Hablemos</a>
@@ -246,8 +230,8 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
   </div>
   <div class="hero-inner">
     <div class="hero-text">
-      <h1>Hacemos crecer tu negocio en internet.<br><span class="grad">Diseño, redes y publicidad</span><br>en un solo equipo.</h1>
-      <p class="hero-p">Diseñamos tu sitio web, configuramos tus redes y gestionamos tu publicidad en Meta, para que tu negocio crezca mientras vos descansas.<br>Trabajamos 100% online.</p>
+      <h1>Hago crecer tu negocio en internet.<br><span class="grad">Diseño, redes y publicidad</span><br>en un solo lugar.</h1>
+      <p class="hero-p">Diseño tu sitio web, configuro tus redes y gestiono tu publicidad en Meta, para que tu negocio crezca mientras vos descansas.<br>Trabajo 100% online.</p>
       <div class="hero-actions">
         <a href="#servicios" class="btn btn-glow">Ver servicios</a>
         <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios" class="btn btn-wa" target="_blank" rel="noopener">
@@ -256,7 +240,7 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
         </a>
       </div>
       <div class="hero-stats">
-        <div class="hstat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Entrega a acordar según demanda</div>
+        <div class="hstat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Fecha de entrega acordada antes de empezar</div>
         <div class="hstat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>100% online</div>
         <div class="hstat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Resultados medibles con Pixel</div>
       </div>
@@ -274,7 +258,7 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
   <div class="wrap-wide">
     <div class="ey">Servicios</div>
     <h2 class="sh">Lo que podés contratar</h2>
-    <p class="sp">Cada negocio es diferente. Consultanos y te armamos una cotización a medida.</p>
+    <p class="sp">Cada negocio es diferente. Consultame y te armo una cotización a medida.</p>
 
     <div class="svc-grid">
 
@@ -325,7 +309,7 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
           <div class="svc-ico"><img loading="lazy" decoding="async" src="svc-03.png" alt="Gestión de publicidad en Meta"></div>
         </div>
         <div class="svc-name">Gestión de publicidad en Meta</div>
-        <p class="svc-desc">Incluye todo del servicio 02 más la gestión completa de tus campañas en Facebook e Instagram. Nos encargamos de todo, vos solo ves los resultados.</p>
+        <p class="svc-desc">Incluye todo del servicio 02 más la gestión completa de tus campañas en Facebook e Instagram. Me encargo de todo, vos solo ves los resultados.</p>
         <div class="svc-items">
           <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Todo lo del servicio 02</div>
           <div class="si ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Creación y gestión de campañas</div>
@@ -341,7 +325,7 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
       <div class="svc-card feat">
         <div style="display:flex;align-items:center;justify-content:space-between">
           <div class="svc-num">04</div>
-          <div class="svc-ico"><img loading="lazy" decoding="async" src="svc-03.png" alt="Pack Completo"></div>
+          <div class="svc-ico"><img loading="lazy" decoding="async" src="svc-04.svg" alt="Pack Completo"></div>
         </div>
         <div class="pill" style="width:fit-content">★ Más completo</div>
         <div class="svc-name">Pack Completo</div>
@@ -364,34 +348,73 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
 <!-- POR QUÉ ANTO DIGITAL -->
 <section class="sec-alt">
   <div class="wrap">
-    <div class="ey">Por qué elegirnos</div>
-    <h2 class="sh">No solo hacemos la página.<br><span class="grad">Nos interesa que tu negocio crezca.</span></h2>
+    <div class="ey">Por qué elegirme</div>
+    <h2 class="sh">No solo hago la página.<br><span class="grad">Me interesa que tu negocio crezca.</span></h2>
     <div class="dif-grid">
       <div class="dif-card">
         <div class="dif-icon">📊</div>
         <div class="dif-title">Resultados medibles</div>
-        <div class="dif-desc">Instalamos el Pixel de Meta en tu página para trackear conversiones reales — no palabras, datos. Sabés exactamente cuántos leads llegaron y de dónde.</div>
+        <div class="dif-desc">Instalo el Pixel de Meta en tu página para trackear conversiones reales — no palabras, datos. Sabés exactamente cuántos leads llegaron y de dónde.</div>
       </div>
       <div class="dif-card">
         <div class="dif-icon">🎯</div>
         <div class="dif-title">Atención personalizada</div>
-        <div class="dif-desc">Trabajamos con un número limitado de clientes para dedicarnos a cada uno. Siempre buscando soluciones específicas para tu negocio, no una fórmula genérica.</div>
+        <div class="dif-desc">Trabajo con un número limitado de clientes para dedicarme a cada uno. Siempre buscando soluciones específicas para tu negocio, no una fórmula genérica.</div>
       </div>
       <div class="dif-card">
         <div class="dif-icon">⚙️</div>
         <div class="dif-title">Sistema que trabaja solo</div>
-        <div class="dif-desc">Con el Pack Completo configuramos automatizaciones que siguen trabajando aunque vos estés ocupado. Tu negocio responde leads a las 2am sin que hagas nada.</div>
+        <div class="dif-desc">Con el Pack Completo configuro automatizaciones que siguen trabajando aunque vos estés ocupado. Tu negocio responde leads a las 2am sin que hagas nada.</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- PORTFOLIO -->
+<section id="como-trabajo" style="padding-block:4rem;border-top:1px solid var(--div)">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px">
+    <div class="ey">Cómo trabajo</div>
+    <h2 class="sh">Paso a paso, <span class="grad">con vos</span></h2>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-n">01</div>
+        <div class="step-title">Propuesta</div>
+        <div class="step-desc">Me contás qué necesitás y te mando una propuesta a medida.</div>
+      </div>
+      <div class="step">
+        <div class="step-n">02</div>
+        <div class="step-title">Datos de tu negocio</div>
+        <div class="step-desc">Me pasás tu logo, fotos, textos y accesos.</div>
+      </div>
+      <div class="step">
+        <div class="step-n">03</div>
+        <div class="step-title">Diseño</div>
+        <div class="step-desc">Armo tu proyecto pensado para tu negocio.</div>
+      </div>
+      <div class="step">
+        <div class="step-n">04</div>
+        <div class="step-title">Revisión</div>
+        <div class="step-desc">Lo ves antes de publicar y hago los ajustes.</div>
+      </div>
+      <div class="step">
+        <div class="step-n">05</div>
+        <div class="step-title">Entrega</div>
+        <div class="step-desc">Queda publicado y te explico cómo usarlo.</div>
+      </div>
+      <div class="step">
+        <div class="step-n">06</div>
+        <div class="step-title">Seguimiento</div>
+        <div class="step-desc">Sigo disponible para tus dudas y cambios.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="portfolio">
   <div class="wrap">
     <div class="ey">Portfolio</div>
     <h2 class="sh">Trabajos realizados</h2>
-    <p class="sp">Proyectos que armamos para clientes y para nosotros, cada uno pensado a medida.</p>
+    <p class="sp">Proyectos que armé para clientes y propios, cada uno pensado a medida.</p>
     <div class="port-grid">
       <a class="port-card" href="https://www.instagram.com/art.z.anime" target="_blank" rel="noopener">
         <span class="port-tag">Instagram activo</span>
@@ -417,12 +440,12 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
           <img loading="lazy" decoding="async" src="logo-guias.png" alt="anto.digital" style="width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0">
           <h3>Tienda de guías digitales</h3>
         </div>
-        <p>Sitio de venta de nuestras guías de sanación emocional, con pasarela de pago y publicidad en Meta.</p>
+        <p>Sitio de venta de mis guías de sanación emocional, con pasarela de pago y publicidad en Meta.</p>
       </div>
     </div>
     <div class="port-placeholder">
       <p>¿Querés ser parte del portfolio?</p>
-      <p style="font-size:.8rem;max-width:480px">Escribinos por WhatsApp. Al hacerlo, autorizás que mostremos tu proyecto (nombre, logo o foto y redes) en este sitio. Podés pedir que lo retiremos cuando quieras.</p>
+      <p style="font-size:.8rem;max-width:480px">Escribime por WhatsApp. Al hacerlo, autorizás que muestre tu proyecto (nombre, logo o foto y redes) en este sitio. Podés pedir que lo retire cuando quieras.</p>
       <a href="https://wa.me/5492281321111?text=Hola!%20Quiero%20ser%20parte%20del%20portfolio%20de%20Anto%20Digital.%20Autorizo%20que%20se%20muestre%20mi%20proyecto%20(nombre%2C%20logo%20o%20foto%20y%20redes)%20en%20el%20sitio%20web." class="btn-wa" target="_blank" rel="noopener">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
         Consultar por WhatsApp
@@ -435,8 +458,8 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
 <section class="sec-alt" id="resenas">
   <div class="wrap">
     <div class="ey">Reseñas</div>
-    <h2 class="sh">Lo que dicen nuestros clientes</h2>
-    <p class="sp">Opiniones reales de personas con las que trabajamos.</p>
+    <h2 class="sh">Lo que dicen mis clientes</h2>
+    <p class="sp">Opiniones reales de personas con las que trabajé.</p>
     <div class="reviews-grid">
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
@@ -469,7 +492,7 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="ey">Tu opinión importa</div>
     <h2 class="sh">Dejá tu reseña y <span class="grad">recibí tu regalo</span></h2>
-    <p class="sp" style="margin-bottom:2rem">Si ya trabajamos juntos, te regalamos nuestra guía <strong>El Niño que No Sanó</strong> por dejar tu opinión. Son 3 pasos simples.</p>
+    <p class="sp" style="margin-bottom:2rem">Si ya trabajamos juntos, te regalo mi guía <strong>El Niño que No Sanó</strong> por dejar tu opinión. Son 3 pasos simples.</p>
     <div class="steps-grid">
       <div class="step">
         <div class="step-n">01</div>
@@ -479,12 +502,12 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
       <div class="step">
         <div class="step-n">02</div>
         <div class="step-title">Enviala por WhatsApp</div>
-        <div class="step-desc">Envianos el texto junto con tu nombre (o el que querés que aparezca) y, si querés, tu foto de perfil. Al enviarla, autorizás su publicación en esta página.</div>
+        <div class="step-desc">Enviame el texto junto con tu nombre (o el que querés que aparezca) y, si querés, tu foto de perfil. Al enviarla, autorizás su publicación en esta página.</div>
       </div>
       <div class="step">
         <div class="step-n">03</div>
         <div class="step-title">Recibí tu guía de regalo</div>
-        <div class="step-desc">Te mandamos tu guía <strong>El Niño que No Sanó</strong> apenas publiquemos tu reseña. ¡Listo!</div>
+        <div class="step-desc">Te mando tu guía <strong>El Niño que No Sanó</strong> apenas publique tu reseña. ¡Listo!</div>
       </div>
     </div>
     <div style="margin-top:2rem">
@@ -492,7 +515,7 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
         Dejar mi reseña y recibir mi regalo
       </a>
-      <p style="margin-top:.9rem;font-size:.8rem;color:var(--fg3);max-width:520px;line-height:1.6">Al tocar el botón se abre WhatsApp con un mensaje donde autorizás que publiquemos tu reseña, tu nombre y tu foto de perfil en este sitio.</p>
+      <p style="margin-top:.9rem;font-size:.8rem;color:var(--fg3);max-width:520px;line-height:1.6">Al tocar el botón se abre WhatsApp con un mensaje donde autorizás que publique tu reseña, tu nombre y tu foto de perfil en este sitio.</p>
     </div>
   </div>
 </section>
@@ -500,21 +523,21 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
 <!-- SOBRE MÍ -->
 <section class="sec-alt" id="sobre-mi">
   <div class="wrap">
-    <div class="ey">Quiénes somos</div>
-    <h2 class="sh">Hola, soy <span class="grad">Anto</span> y somos un equipo</h2>
+    <div class="ey">Sobre mí</div>
+    <h2 class="sh">Hola, soy <span class="grad">Anto</span> y trabajo con vos</h2>
     <div class="sobre-grid">
       <img loading="lazy" decoding="async" src="foto-anto.jpg" alt="Antonela" class="sobre-foto" onclick="document.getElementById('lightbox-anto').style.display='flex'">
       <div class="sobre-text">
-        <p>Soy la creadora de <a href="https://www.instagram.com/anto.digital.09" target="_blank" rel="noopener" style="color:var(--a1);font-weight:700;text-decoration:none;">anto.digital</a>, donde ofrecemos productos digitales diseñados para acompañarte en distintas etapas de tu vida. Con el tiempo, empezamos a ayudar a otros emprendedores a tener su propio espacio en internet — y así nació este servicio. Hoy somos un equipo de profesionales que se ocupa del diseño, la publicidad y las automatizaciones.</p>
-        <p>Entre todos ayudamos a profesionales y negocios a tener una presencia digital real: una página que convierte visitas en clientes, con pasarelas de pago automatizadas y publicidad que llega a las personas correctas.</p>
-        <p>Trabajamos 100% online para clientes de todo el mundo. Lo que hacemos para nuestros clientes es lo mismo que ya aplicamos en proyectos propios.</p>
-        <p class="sobre-quote">"Si tu negocio existe, merece estar en internet de manera profesional. Nuestro equipo te acompaña en ese proceso, paso a paso, sin complicaciones técnicas."</p>
+        <p>Soy la creadora de <a href="https://www.instagram.com/anto.digital.09" target="_blank" rel="noopener" style="color:var(--a1);font-weight:700;text-decoration:none;">Anto Digital</a>, donde ofrezco productos digitales diseñados para acompañarte en distintas etapas de tu vida. Con el tiempo, empecé a ayudar a otros emprendedores a tener su propio espacio en internet — y así nació este servicio. Hoy me ocupo personalmente del diseño, la publicidad y las automatizaciones.</p>
+        <p>Ayudo a profesionales y negocios a tener una presencia digital real: una página que convierte visitas en clientes, con pasarelas de pago automatizadas y publicidad que llega a las personas correctas.</p>
+        <p>Trabajo 100% online para clientes de todo el mundo. Lo que hago para mis clientes es lo mismo que ya aplico en proyectos propios.</p>
+        <p class="sobre-quote">"Si tu negocio existe, merece estar en internet de manera profesional. Te acompaño en ese proceso, paso a paso, sin complicaciones técnicas."</p>
         <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios" class="btn-wa" target="_blank" rel="noopener">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
           Hablemos por WhatsApp
         </a>
         <div style="margin-top:1.4rem">
-          <div style="font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);margin-bottom:.6rem">Seguinos en redes</div>
+          <div style="font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);margin-bottom:.6rem">Seguime en redes</div>
           <div style="display:flex;gap:.6rem;flex-wrap:wrap">
             <a href="https://www.instagram.com/anto.digital.09" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1.1rem .5rem .8rem;border-radius:999px;background:#fff;border:1px solid #d6e2fb;color:#111;font-size:.85rem;font-weight:600;text-decoration:none">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="igg" x1="0" y1="24" x2="24" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FEDA75"/><stop offset=".3" stop-color="#F58529"/><stop offset=".55" stop-color="#DD2A7B"/><stop offset="1" stop-color="#8134AF"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="url(#igg)" stroke-width="2"/><circle cx="12" cy="12" r="4.2" stroke="url(#igg)" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="#DD2A7B"/></svg>
@@ -540,10 +563,10 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
   <div class="wrap" style="text-align:center">
     <div class="ey" style="justify-content:center">Empezá hoy</div>
     <h2 class="sh">¿Tu negocio no está en internet<br>todavía?</h2>
-    <p style="color:var(--fg2);font-size:.96rem;max-width:500px;margin:0 auto 2rem">Cada día sin presencia digital es un cliente que no te encontró. Escribinos y en menos de 24hs te contamos cómo podemos arrancar.</p>
+    <p style="color:var(--fg2);font-size:.96rem;max-width:500px;margin:0 auto 2rem">Cada día sin presencia digital es un cliente que no te encontró. Escribime y en menos de 24hs te cuento cómo podemos arrancar.</p>
     <a href="https://wa.me/5492281321111?text=Hola!%20Me%20interesa%20saber%20m%C3%A1s%20sobre%20tus%20servicios%20digitales" class="btn-wa" target="_blank" rel="noopener">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-      Escribinos por WhatsApp
+      Escribime por WhatsApp
     </a>
   </div>
 </section>
@@ -553,8 +576,8 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
   <div class="wrap" style="text-align:center">
     <div class="ey">Contacto</div>
     <h2 class="sh">¿Tenés alguna duda o necesitás algo distinto?</h2>
-    <p class="sp" style="margin:0 auto 2rem">Consultanos por cualquier servicio. Nos adaptamos a tus necesidades y te ofrecemos la mejor solución para tu negocio. Escribinos cuando quieras: te respondemos a la brevedad.</p>
-    <a href="https://wa.me/5492281321111?text=Hola!%20Tengo%20una%20consulta" class="btn-wa" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg> Escribinos por WhatsApp</a>
+    <p class="sp" style="margin:0 auto 2rem">Consultame por cualquier servicio. Me adapto a tus necesidades y te ofrezco la mejor solución para tu negocio. Escribime cuando quieras: te respondo a la brevedad.</p>
+    <a href="https://wa.me/5492281321111?text=Hola!%20Tengo%20una%20consulta" class="btn-wa" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.546 5.877L0 24l6.336-1.521A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.197-1.349l-.371-.218-3.863.927.964-3.771-.24-.387A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg> Escribime por WhatsApp</a>
   </div>
 </section>
 
@@ -574,25 +597,6 @@ src="https://www.facebook.com/tr?id=1891306918855319&ev=PageView&noscript=1"
     <p class="footer-copy">© Anto Digital</p>
   </div>
 </footer>
-
-<!-- COOKIE CONSENT -->
-<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:rgba(9,21,64,.97);backdrop-filter:blur(12px);border-top:1px solid rgba(37,99,235,.3);padding:14px 20px;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
-  <p style="margin:0;font-size:.82rem;color:#cbd5e1;flex:1;min-width:220px">Este sitio usa cookies del Pixel de Meta para medir el rendimiento de nuestra publicidad. <a href="politica-privacidad.html" style="color:#93c5fd;text-decoration:underline">Ver política de privacidad</a>.</p>
-  <div style="display:flex;gap:10px;flex-shrink:0">
-    <button onclick="closeCookieBanner()" style="background:linear-gradient(135deg,#2563eb,#1a4abf);color:#fff;border:none;border-radius:8px;padding:8px 20px;font-size:.82rem;font-weight:600;cursor:pointer">Entendido</button>
-  </div>
-</div>
-<script>
-(function(){
-  if(!localStorage.getItem('cookie_ok')){
-    document.getElementById('cookie-banner').style.display='flex';
-  }
-})();
-function closeCookieBanner(){
-  localStorage.setItem('cookie_ok','1');
-  document.getElementById('cookie-banner').style.display='none';
-}
-</script>
 
 <!-- LIGHTBOX FOTO -->
 <div id="lightbox-anto" onclick="this.style.display='none'">
@@ -666,14 +670,14 @@ const tree = {
     ]
   },
   precios: {
-    bot: 'Los precios se cotizan a medida según cada proyecto. Escribinos por WhatsApp y te respondemos en menos de 24hs con una cotización personalizada 👇',
+    bot: 'Los precios se cotizan a medida según cada proyecto. Escribime por WhatsApp y te respondo en menos de 24hs con una cotización personalizada 👇',
     opts: [
       { text: '💬 Consultar precio por WhatsApp', next: 'wa' },
       { text: '← Volver', next: 'start' },
     ]
   },
   tiempos: {
-    bot: '⏱ Tiempos de entrega\n\nEl plazo máximo es de 7 días hábiles para cualquier servicio.\n\n📌 El plazo empieza a correr cuando recibimos el pago y todo el material del cliente (fotos, textos, logo, etc.).',
+    bot: '⏱ Tiempos de entrega\n\nEl plazo máximo es de 7 días hábiles para cualquier servicio.\n\n📌 El plazo empieza a correr cuando recibo el pago y todo el material del cliente (fotos, textos, logo, etc.).',
     opts: [
       { text: '← Volver', next: 'start' },
       { text: '💬 Hablar con Antonela', next: 'wa' },
