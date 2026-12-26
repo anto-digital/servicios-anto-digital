@@ -6,7 +6,7 @@
     (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script",CLARITY);
     window.clarity('consent');
   }
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a&&window.fbq){fbq('track','Contact');}});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a&&!a.hasAttribute('data-arr')&&window.fbq){fbq('track','Contact');}});
   var v=null; try{v=localStorage.getItem(KEY)}catch(e){}
   if(v==='si'){cargar();return;}
   if(v==='no')return;
